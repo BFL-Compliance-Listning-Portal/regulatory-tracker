@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:08:51.619Z",
+  "generatedAt": "2026-12-06T02:58:52.527Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
@@ -104,8 +104,9 @@
         }
       ],
       "ts": 1796504532407,
-      "ok": true,
-      "newCount": 0
+      "ok": false,
+      "newCount": 0,
+      "error": "HTTP 403"
     },
     "NEWSLETTER_1": {
       "rows": [
@@ -190,7 +191,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504539782,
+      "ts": 1796525572069,
       "ok": true,
       "newCount": 0
     },
@@ -204,7 +205,7 @@
           "title": "The Reserve Bank of India has raised the policy repo rate to 6%, impacting borrowing costs for households. Banks typically adjust lending rates faster than deposit rates in response to this change. Over 50% of bank loans are tied to the repo rate, allowing quicker transmission to borrowers. The lag in adjusting deposit rates may affect savers, potentially leading to lower returns.",
           "desc": "",
           "link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-rate-hike-why-borrowers-feel-the-pinch-faster-while-depositors-wait-2-4-months-for-higher-returns/articleshow/136455802.cms",
-          "isNew": true
+          "isNew": false
         },
         {
           "sr": 2,
@@ -247,20 +248,20 @@
           "isNew": false
         }
       ],
-      "ts": 1796504541599,
+      "ts": 1796525573866,
       "ok": true,
-      "newCount": 1
+      "newCount": 0
     },
     "NEWSLETTER_3": {
       "rows": [
         {
           "sr": 1,
-          "date": "05 Dec 2026",
+          "date": "06 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan",
-          "desc": "The campaign will cover all Gram Panchayats and urban local bodies in the state until February 12, 2027, offering banking and social security services to residents",
-          "link": "https://www.business-standard.com/finance/news/rbi-guv-sanjay-malhotra-launches-financial-inclusion-drive-in-rajasthan-126120500872_1.html",
+          "title": "Veritas Finance to launch â‚¹1,184-crore IPO on Dec 9 to support growth",
+          "desc": "The NBFC will raise up to â‚¹900 crore through a fresh issue to strengthen its capital base and support future lending, while planning expansion into western and northern India",
+          "link": "https://www.business-standard.com/markets/ipo/veritas-finance-ipo-december-9-price-band-333-351-1184-crore-issue-126120600044_1.html",
           "isNew": true
         },
         {
@@ -268,23 +269,33 @@
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Galaxy Health eyes five-fold premium growth to â‚¹2,000 crore by FY30",
-          "desc": "Health Insurance targets gross written premiums of â‚¹2,000 crore by FY30, following 201 per cent growth in premium collections during the first eight months of FY27",
-          "link": "https://www.business-standard.com/companies/news/galaxy-health-eyes-five-fold-premium-growth-to-2-000-crore-by-fy30-126120500780_1.html",
-          "isNew": true
+          "title": "RBI Guv Sanjay Malhotra launches financial inclusion drive in Rajasthan",
+          "desc": "The campaign will cover all Gram Panchayats and urban local bodies in the state until February 12, 2027, offering banking and social security services to residents",
+          "link": "https://www.business-standard.com/finance/news/rbi-guv-sanjay-malhotra-launches-financial-inclusion-drive-in-rajasthan-126120500872_1.html",
+          "isNew": false
         },
         {
           "sr": 3,
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman",
-          "desc": "Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent interest rate hike.\nSitharaman further",
-          "link": "https://www.business-standard.com/finance/news/fm-sees-positive-2026-27-growth-despite-rbi-rate-hike-investment-picks-up-126120500661_1.html",
-          "isNew": true
+          "title": "Galaxy Health eyes five-fold premium growth to â‚¹2,000 crore by FY30",
+          "desc": "Health Insurance targets gross written premiums of â‚¹2,000 crore by FY30, following 201 per cent growth in premium collections during the first eight months of FY27",
+          "link": "https://www.business-standard.com/companies/news/galaxy-health-eyes-five-fold-premium-growth-to-2-000-crore-by-fy30-126120500780_1.html",
+          "isNew": false
         },
         {
           "sr": 4,
+          "date": "05 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Higher pvt investment to drive FY27 growth despite rate hike: FM Sitharaman",
+          "desc": "Finance Minister Nirmala Sitharaman said private sector investment is gaining momentum and expects 2026-27 to deliver positive growth even after the RBI's recent interest rate hike.\nSitharaman further",
+          "link": "https://www.business-standard.com/finance/news/fm-sees-positive-2026-27-growth-despite-rbi-rate-hike-investment-picks-up-126120500661_1.html",
+          "isNew": false
+        },
+        {
+          "sr": 5,
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -294,7 +305,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -304,7 +315,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -314,7 +325,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "05 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -324,7 +335,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -334,7 +345,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -344,7 +355,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -354,7 +365,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -364,7 +375,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -374,7 +385,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -384,7 +395,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -394,7 +405,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 16,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -404,7 +415,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 17,
           "date": "04 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -412,21 +423,11 @@
           "desc": "The expansion of the Account Aggregator framework is expected to make consent-based financial data sharing more inclusive and improve access to credit for individuals and businesses",
           "link": "https://www.business-standard.com/finance/news/rbi-to-expand-account-aggregator-framework-to-joint-corporate-accounts-126120401285_1.html",
           "isNew": false
-        },
-        {
-          "sr": 17,
-          "date": "04 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Bank of Maharashtra hikes FD rates by up to 125 bps after RBI rate hike",
-          "desc": "Effective December 5, Bank of Maharashtra will offer interest rates of 6.85 per cent to general customers and 7.6 per cent to super senior citizens on its 400-day deposit scheme",
-          "link": "https://www.business-standard.com/industry/banking/bank-of-maharashtra-hikes-fd-rates-by-up-to-125-bps-after-rbi-rate-hike-126120401215_1.html",
-          "isNew": false
         }
       ],
-      "ts": 1796504552102,
+      "ts": 1796525584841,
       "ok": true,
-      "newCount": 3
+      "newCount": 1
     },
     "NEWSLETTER_4": {
       "rows": [
@@ -461,7 +462,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504553428,
+      "ts": 1796525586444,
       "ok": true,
       "newCount": 0
     },
@@ -473,18 +474,17 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1796504574410,
+      "ts": 1796525607566,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1796475393582,
-      "ok": false,
-      "error": "HTTP 403"
+      "ts": 1796525609119,
+      "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [],
-      "ts": 1796504595422,
+      "ts": 1796525610820,
       "ok": true
     },
     "SEBI_0": {
@@ -3490,7 +3490,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504634669,
+      "ts": 1796525647165,
       "ok": true,
       "newCount": 0
     },
@@ -4528,7 +4528,7 @@
         },
         {
           "sr": 104,
-          "date": "09 Apr 2018",
+          "date": "10 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -4538,18 +4538,8 @@
         },
         {
           "sr": 105,
-          "date": "16 Dec 2016",
-          "year": 2016,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "15 Dec 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4557,9 +4547,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "14 Sept 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4568,18 +4568,8 @@
         },
         {
           "sr": 108,
-          "date": "26 May 2015",
-          "year": 2015,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "07 May 2015",
-          "year": 2015,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4587,9 +4577,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "01 Oct 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4598,8 +4598,8 @@
         },
         {
           "sr": 111,
-          "date": "20 May 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -4608,8 +4608,8 @@
         },
         {
           "sr": 112,
-          "date": "07 Apr 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4618,8 +4618,8 @@
         },
         {
           "sr": 113,
-          "date": "11 Sept 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4628,18 +4628,8 @@
         },
         {
           "sr": 114,
-          "date": "17 Apr 2013",
-          "year": 2013,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "15 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4647,9 +4637,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange - Cash Market",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "01 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4658,8 +4658,8 @@
         },
         {
           "sr": 117,
-          "date": "11 May 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4668,8 +4668,8 @@
         },
         {
           "sr": 118,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4678,8 +4678,8 @@
         },
         {
           "sr": 119,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -4688,8 +4688,8 @@
         },
         {
           "sr": 120,
-          "date": "02 Jan 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4698,18 +4698,8 @@
         },
         {
           "sr": 121,
-          "date": "07 Jan 2011",
-          "year": 2011,
-          "cat": "Master Circular",
-          "title": "Master Circular for Mutual Funds",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "AML/CFT- Master Circular",
           "desc": "",
@@ -4717,9 +4707,9 @@
           "isNew": false
         },
         {
-          "sr": 123,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 122,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4727,9 +4717,9 @@
           "isNew": false
         },
         {
-          "sr": 124,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 123,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master circular for Exchange Traded Derivatives",
           "desc": "",
@@ -4737,9 +4727,19 @@
           "isNew": false
         },
         {
+          "sr": 124,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Mutual Funds",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4837,7 +4837,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504655631,
+      "ts": 1796525666792,
       "ok": true,
       "newCount": 0
     },
@@ -5094,7 +5094,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504658487,
+      "ts": 1796525669208,
       "ok": true,
       "newCount": 0
     },
@@ -8101,7 +8101,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504696850,
+      "ts": 1796525705383,
       "ok": true,
       "newCount": 0
     },
@@ -9298,7 +9298,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504700477,
+      "ts": 1796525708527,
       "ok": true,
       "newCount": 0
     },
@@ -9325,7 +9325,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504702335,
+      "ts": 1796525710278,
       "ok": true,
       "newCount": 0
     },
@@ -12332,7 +12332,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504743130,
+      "ts": 1796525749043,
       "ok": true,
       "newCount": 0
     },
@@ -12346,7 +12346,7 @@
           "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
           "desc": "",
           "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&amp;Mode=0",
-          "isNew": true
+          "isNew": false
         },
         {
           "sr": 2,
@@ -12609,9 +12609,9 @@
           "isNew": false
         }
       ],
-      "ts": 1796504745467,
+      "ts": 1796525751266,
       "ok": true,
-      "newCount": 1
+      "newCount": 0
     },
     "RBI_1": {
       "rows": [
@@ -15616,7 +15616,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504750534,
+      "ts": 1796525754110,
       "ok": true,
       "newCount": 0
     },
@@ -15633,7 +15633,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504752644,
+      "ts": 1796525756112,
       "ok": true,
       "newCount": 0
     },
@@ -15840,7 +15840,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504754903,
+      "ts": 1796525758038,
       "ok": true,
       "newCount": 0
     },
@@ -16097,7 +16097,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504764297,
+      "ts": 1796525767530,
       "ok": true,
       "newCount": 0
     },
@@ -19104,7 +19104,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504766466,
+      "ts": 1796525769627,
       "ok": true,
       "newCount": 0
     },
@@ -19311,7 +19311,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504769572,
+      "ts": 1796525772858,
       "ok": true,
       "newCount": 0
     },
@@ -19518,7 +19518,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504772638,
+      "ts": 1796525775937,
       "ok": true,
       "newCount": 0
     },
@@ -19725,7 +19725,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504775869,
+      "ts": 1796525779070,
       "ok": true,
       "newCount": 0
     },
@@ -19738,7 +19738,8 @@
           "cat": "Rules",
           "title": "Investor Education and Protection Fund Authority(Acounting, Audit, Transfer and Refund) Second Amendment Rules, 2019 | 803 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
+          "isNew": false
         },
         {
           "sr": 2,
@@ -19747,7 +19748,8 @@
           "cat": "Rules",
           "title": "Investor Education and Protection Fund Authority(Accounting, Audit, Transfer And Refund) Amendment Rules,2019 | 750 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
+          "isNew": false
         },
         {
           "sr": 3,
@@ -19756,7 +19758,8 @@
           "cat": "Rules",
           "title": "Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, holding of meetings and provision for offices and officers) Rules, 2016. | 139 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
+          "isNew": false
         },
         {
           "sr": 4,
@@ -19765,7 +19768,8 @@
           "cat": "Rules",
           "title": "Investor Education and Protection Fund (Uploading of information regarding unpaid and unclaimed amounts lying with companies) Rules, 2012. | 174 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
+          "isNew": false
         },
         {
           "sr": 5,
@@ -19774,10 +19778,11 @@
           "cat": "Rules",
           "title": "Investor Education and Protection Fund (awareness and protection of investors) Rules, 2001. | 177 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
+          "isNew": false
         }
       ],
-      "ts": 1796504788970,
+      "ts": 1796525789409,
       "ok": true,
       "newCount": 0
     },
@@ -19790,7 +19795,8 @@
           "cat": "Circular",
           "title": "Notice inviting comments from various stakeholders on draft rules for refund process from IEPF Authority | 1 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
+          "isNew": false
         },
         {
           "sr": 2,
@@ -19799,7 +19805,8 @@
           "cat": "Circular",
           "title": "Common booklet-unclaimed dividend and shares -English | 2 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
+          "isNew": false
         },
         {
           "sr": 3,
@@ -19808,28 +19815,31 @@
           "cat": "Circular",
           "title": "Common Booklet -unclaimed dividend and shares -Hindi | 2 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
+          "isNew": false
         },
         {
           "sr": 4,
           "date": "29 Aug 2025",
           "year": 2025,
           "cat": "Circular",
-          "title": "Public Notice in the matter of Niveshak Shivir (Hindi) | 3 MB",
+          "title": "Public Notice in the matter of Niveshak Shivir | 3 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
+          "isNew": false
         },
         {
           "sr": 5,
           "date": "29 Aug 2025",
           "year": 2025,
           "cat": "Circular",
-          "title": "Public Notice in the matter of Niveshak Shivir | 3 MB",
+          "title": "Public Notice in the matter of Niveshak Shivir (Hindi) | 3 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
+          "isNew": false
         }
       ],
-      "ts": 1796504793710,
+      "ts": 1796525794193,
       "ok": true,
       "newCount": 0
     },
@@ -19842,7 +19852,8 @@
           "cat": "Orders",
           "title": "Notice under Rule 7(3) or 7(7) of IEPFA(AATR) Rules, 2016 dated 26/05/2025 | 297 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
+          "isNew": false
         },
         {
           "sr": 2,
@@ -19851,7 +19862,8 @@
           "cat": "Orders",
           "title": "Notice under Rule 7(3) or 7(7) of IEPFA(AATR) Rules, 2016 dated 20.06.2024 | 359 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
+          "isNew": false
         },
         {
           "sr": 3,
@@ -19860,7 +19872,8 @@
           "cat": "Orders",
           "title": "Order of IEPFA for rejection of SRNs under rule 7(3) and 7(7) on 28.03.2024 | 664 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
+          "isNew": false
         },
         {
           "sr": 4,
@@ -19869,7 +19882,8 @@
           "cat": "Orders",
           "title": "List of Claim SRNs liable for rejection under rule 7(3) where company has not filed any VR | 1 MB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
+          "isNew": false
         },
         {
           "sr": 5,
@@ -19878,10 +19892,11 @@
           "cat": "Orders",
           "title": "List of Claim SRNs liable for rejection under rule 7(7) where company has not filed revised VR | 683 KB",
           "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#"
+          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
+          "isNew": false
         }
       ],
-      "ts": 1796504798469,
+      "ts": 1796525798929,
       "ok": true,
       "newCount": 0
     },
@@ -19908,28 +19923,28 @@
           "isNew": false
         }
       ],
-      "ts": 1796504811453,
+      "ts": 1796525810458,
       "ok": true,
       "newCount": 0
     },
     "MCA_1": {
       "rows": [],
-      "ts": 1796504831215,
+      "ts": 1796525836082,
       "ok": true
     },
     "MCA_2": {
       "rows": [],
-      "ts": 1796504853206,
+      "ts": 1796525855688,
       "ok": true
     },
     "MCA_3": {
       "rows": [],
-      "ts": 1796504872790,
+      "ts": 1796525876849,
       "ok": true
     },
     "MCA_4": {
       "rows": [],
-      "ts": 1796504894633,
+      "ts": 1796525895908,
       "ok": true
     },
     "NFRA_0": {
@@ -19995,7 +20010,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504897461,
+      "ts": 1796525898929,
       "ok": true,
       "newCount": 0
     },
@@ -20122,7 +20137,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504898961,
+      "ts": 1796525900410,
       "ok": true,
       "newCount": 0
     },
@@ -20239,7 +20254,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504900458,
+      "ts": 1796525901890,
       "ok": true,
       "newCount": 0
     },
@@ -20366,7 +20381,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796504901962,
+      "ts": 1796525903369,
       "ok": true,
       "newCount": 0
     },
