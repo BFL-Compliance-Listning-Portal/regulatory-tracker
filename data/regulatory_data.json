@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:55:08.012Z",
+  "generatedAt": "2026-12-09T07:26:28.980Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
@@ -112,6 +112,26 @@
       "rows": [
         {
           "sr": 1,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "‘Make In India Important For Us’, Says Airbus India MD; Eyes $2 Billion Sourcing Before 2030Dec 9, 2026, 12:03 IST",
+          "desc": "",
+          "link": "https://www.timesnownews.com/business-economy/companies/make-in-india-important-for-us-says-airbus-india-md-eyes-2-billion-sourcing-before-2030-article-156639575",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "08 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "RBI Proposes New Loan Interest Rate Disclosure Rules: What Banks Must Tell Borrowers From April 2027Dec 8, 2026, 20:36 IST",
+          "desc": "",
+          "link": "https://www.timesnownews.com/business-economy/industry/rbi-proposes-new-loan-interest-rate-disclosure-rules-what-banks-must-tell-borrowers-from-april-2027-article-156636467",
+          "isNew": true
+        },
+        {
+          "sr": 3,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -121,7 +141,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 4,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -131,7 +151,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 5,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -141,9 +161,9 @@
           "isNew": false
         }
       ],
-      "ts": 1796770058820,
+      "ts": 1796800806279,
       "ok": true,
-      "newCount": 0
+      "newCount": 2
     },
     "NEWSLETTER_2": {
       "rows": [
@@ -166,29 +186,9 @@
           "desc": "",
           "link": "https://economictimes.indiatimes.com/news/economy/finance/india-current-account-deficit-crude-oil-prices-india-us-trade-deal-rbi/articleshow/136445143.cms",
           "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "03 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "India is projected to experience a major investment cycle from 2026 to 2031, with capital expenditure projected to reach Rs 145-155 lakh crore. This growth will be propelled by interconnected sectors including energy, infrastructure, manufacturing, and exports. Despite positive indicators suggesting continued economic momentum, there are macroeconomic challenges that could impact growth.",
-          "desc": "",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/indias-next-big-growth-cycle-could-bring-rs-155-lakh-crore-in-investments-by-2031-crisil/articleshow/136389202.cms",
-          "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "03 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Foreign professionals coming to India under government schemes will need to disclose their travel history. They must report their stay, salary, and services provided for tax exemptions. This includes filing a new form electronically each year by income-tax return deadlines. Applicants are required to submit evidence of their past stays to meet eligibility criteria. This tax exemption aims to attract non-resident specialists while protecting their foreign-source income.",
-          "desc": "",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/foreign-experts-seeking-tax-relief-in-india-must-disclose-5-year-travel-tax-history/articleshow/136388714.cms",
-          "isNew": false
         }
       ],
-      "ts": 1796770060729,
+      "ts": 1796800808173,
       "ok": true,
       "newCount": 0
     },
@@ -196,168 +196,248 @@
       "rows": [
         {
           "sr": 1,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Only 8% of US voters say Indian immigrants can never fit in, shows survey",
+          "desc": "A Manhattan Institute survey found that 38% said the US should welcome Indian immigrants because they are hardworking and place a high value on education",
+          "link": "https://www.business-standard.com/immigration/us-voters-indian-immigrants-american-society-survey-unfit-immigration-126120900349_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Kellton Tech shares jump 17% on entry into AI infrastructure business",
+          "desc": "Kellton Tech Solutions' partnership with ESDS Software Solution marks its entry into AI infrastructure. Under the partnership, ESDS will host the GPU capacity within its sovereign cloud.",
+          "link": "https://www.business-standard.com/markets/news/kellton-tech-shares-jump-17-on-entry-into-ai-infrastructure-business-126120900335_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "India's retail inflation likely rose to 6.3% in Nov, above RBI target: Poll",
+          "desc": "Higher food and energy prices are expected to push inflation further beyond the RBI's 6 per cent upper tolerance limit, with onion prices nearly doubling since the start of the year",
+          "link": "https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "New tax law, easier property sales: Key regulatory changes for NRIs in 2026",
+          "desc": "Year-end review: A look at the tax, investment, property and disclosure changes that reshaped the rules for NRIs",
+          "link": "https://www.business-standard.com/finance/personal-finance/new-tax-law-easier-property-sales-key-regulatory-changes-for-nris-in-2026-126120900313_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Vivo X500 Pro Max review: A testament to how far imaging on phones can go",
+          "desc": "Vivo X500 Pro Max takes smartphone imaging a step further with a 200MP Zeiss telephoto camera and external lenses. I put its cameras and performance to test to see how it fares beyond the specs sheet",
+          "link": "https://www.business-standard.com/technology/tech-reviews/vivo-x500-pro-max-review-camera-photography-kit-126120900293_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 6,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "SC to hear Axis Trustee's contempt plea against YES Bank on January 19",
+          "desc": "Axis Trustee Services filed the contempt petition on November 6, alleging that YES Bank had failed to comply with the Supreme Court's October 15 judgment that set aside the write-down of the bonds",
+          "link": "https://www.business-standard.com/companies/news/sc-to-hear-axis-trustee-s-contempt-plea-against-yes-bank-on-january-19-126120900286_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 7,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Dixon, Amber, PGEL, Nifty Consumer Durables index eye breakout: Systematix",
+          "desc": "The Nifty Consumer Durables index eyes a larger base breakout at 40,500, above which it can rally towards 43,000 followed by its summit at 44,426, says a Systematix Institutional Equities report.",
+          "link": "https://www.business-standard.com/markets/news/nifty-consumer-durables-index-nears-breakout-dixon-amber-pg-electroplast-in-focus-126120900237_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 8,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Uttar Pradesh Film Policy, 2018: Subsidies, eligibility and implementation",
+          "desc": "The Uttar Pradesh Film Policy, 2018, provided financial and administrative support to producers shooting films in the state and to selected film-related infrastructure",
+          "link": "https://www.business-standard.com/economy/uttar-pradesh/uttar-pradesh-film-policy-2018-subsidies-eligibility-and-implementation-126120200495_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 9,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Medical loans at 0% interest: How they work and what borrowers pay",
+          "desc": "Healthcare financing can help patients meet treatment costs not covered by insurance, but borrowers must check fees, repayment terms and the risk of claim rejection",
+          "link": "https://www.business-standard.com/finance/personal-finance/medical-loans-at-0-interest-how-they-work-and-what-borrowers-pay-126120900236_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 10,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Britannia invests â‚¹200 crore in NIIF Infra Finance via preference shares",
+          "desc": "Leading bakery and food products maker Britannia Industries has invested Rs 200 crore in NIIF Infrastructure Finance Ltd through cumulative non-convertible redeemable preference shares (NCRPS) as part",
+          "link": "https://www.business-standard.com/companies/news/britannia-invests-200-crore-in-niif-infra-finance-via-preference-shares-126120900217_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 11,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Scotch whisky tariff row: UK presses India to fully implement trade deal",
+          "desc": "UK Chancellor John Healey is in India, where he is expected to press Finance Minister Nirmala Sitharaman for full implementation of whisky-related tariff concessions",
+          "link": "https://www.business-standard.com/industry/news/scotch-whisky-tariff-row-uk-presses-india-to-fully-implement-trade-deal-126120900165_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 12,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "CLAT 2027 answer key today at consortiumofnlus.ac.in: Details here",
+          "desc": "CLAT 2027 provisional answer key, response sheet and set-wise question paper to be released today, Dec 9, 2026. Candidates can also raise objections to the answer key until Dec 11, 2026",
+          "link": "https://www.business-standard.com/education/news/clat-2027-answer-key-today-at-consortiumofnlus-ac-in-details-here-nc-126120900137_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 13,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "InCred Holdings IPO review: Brokerages cautious on unsecured loan exposure",
+          "desc": "SBI Sec said that the high share of unsecured loans and the concentration in personal loans coupled with rising inflation, make the loan book susceptible to AQ concerns.",
+          "link": "https://www.business-standard.com/markets/news/incred-holdings-ipo-review-brokerages-cautious-on-unsecured-loan-exposure-126120900146_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 14,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "â‚¹1 cr buys a 2BHK in just 2 cities: The reality behind India's housing boom",
+          "desc": "13 Lakh More Indians Can Afford a â‚¹1 Crore Home. But Can They Find One?",
+          "link": "https://www.business-standard.com/finance/personal-finance/1-cr-buys-a-2bhk-in-just-2-cities-the-reality-behind-india-s-housing-boom-126120900135_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 15,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Woman killed, 2 sons injured in fire at building in Delhi's Chhattarpur",
+          "desc": "A 52-year-old woman was killed and her two sons were injured after a fire broke out in a four-storey building in south Delhi's Chhattarpur area early Wednesday, an officer said.\nThe deceased, identifi",
+          "link": "https://www.business-standard.com/india-news/woman-killed-2-sons-injured-in-fire-at-building-in-delhi-s-chhattarpur-126120900106_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 16,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Samsung to buy Modexus for $14.5 bn in South Korea's biggest overseas deal",
+          "desc": "The $267.35-a-share all-cash deal marks Samsung's push into AI data-centre cooling systems as technology firms seek to capitalise on rising demand for infrastructure supporting the AI boom",
+          "link": "https://www.business-standard.com/world-news/samsung-to-buy-modexus-for-14-5-bn-in-south-korea-s-biggest-overseas-deal-126120900142_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 17,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "US Congressman criticises India's SIR, says 'must speak honestly to ally'",
+          "desc": "US Congressman Jim McGovern slammed the special intensive revision of electoral rolls in India, claiming that the exercise has disenfranchised Muslim voters and asserted that the US must speak honestl",
+          "link": "https://www.business-standard.com/india-news/us-congressman-criticises-india-s-sir-says-must-speak-honestly-to-ally-126120900072_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 18,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Godrej Properties, Newgen Software among 3 stock ideas by Geojit",
+          "desc": "Stocks to buy: Anand James of Geojit Investments is bullish on Godrej Properties, Newgen Software Technologies and Cholamandalam Investment Finance.",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-buy-today-godrej-properties-newgen-software-among-3-stock-ideas-by-geojit-126120900079_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 19,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "Sanjay Malhotra's 2 years at mint road: The Governor's baptism by fire",
           "desc": "With the Goldilocks period turning due to the West Asia conflict, RBI Governor Sanjay Malhotra has deployed a series of conventional and unconventional measures in his second year in office",
           "link": "https://www.business-standard.com/finance/news/sanjay-malhotra-s-2-years-at-mint-road-the-governor-s-baptism-by-fire-126120801431_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 20,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "Datanomics: Gold loans have higher NPA ratio at NBFCs than at banks",
           "desc": "Rising gold prices and a growing share of gold loans highlight the need for caution in lending and recovery practices",
           "link": "https://www.business-standard.com/finance/news/datanomics-gold-loans-have-higher-npa-ratio-at-nbfcs-than-at-banks-126120800711_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 21,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "slice announces $100 million funding round at a $570 million valuation",
           "desc": "The funding round, led by Goodwater Capital and Neo Group, will help the small finance bank build an AI-native banking platform and strengthen its cybersecurity infrastructure",
           "link": "https://www.business-standard.com/companies/news/slice-announces-100-million-funding-round-at-a-570-million-valuation-126120800977_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 22,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "Hyundai-Cochin Shipyard setback exposes gaps in India's maritime ambitions",
           "desc": "The collapse of the proposed Hyundai-Cochin Shipyard joint venture highlights the technology gaps, infrastructure constraints and uncertain demand facing India's global shipbuilding ambitions",
           "link": "https://www.business-standard.com/industry/news/hyundai-cochin-shipyard-setback-exposes-gaps-in-india-s-maritime-ambitions-126120801566_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 23,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "RBI grants QCCP status to AMC Repo Clearing to boost corporate bond market",
           "desc": "The recognition will lower capital requirements for banks participating in tri-party repo transactions in corporate debt securities and support wider participation",
           "link": "https://www.business-standard.com/finance/news/rbi-grants-qccp-status-to-amc-repo-clearing-to-boost-corporate-bond-market-126120801491_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 24,
           "date": "08 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "RBI proposes standardised loan-rate disclosures, brings MSMEs under ambit",
           "desc": "The proposed norms, set to take effect from April 1, 2027, aim to improve loan pricing transparency and require banks to disclose minimum, maximum and weighted average rates",
           "link": "https://www.business-standard.com/finance/news/rbi-proposes-standardised-loan-rate-disclosures-brings-msmes-under-ambit-126120801482_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 7,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "AI agents likely to drive demand for infra expansion, says Dell CTO",
-          "desc": "Dell Technologies expects AI agents to drive infrastructure demand in 2027, with enterprises focusing on governance, digital identities and measurable business outcomes",
-          "link": "https://www.business-standard.com/industry/news/ai-agents-likely-to-drive-demand-for-ai-infrastructure-in-2027-dell-cto-126120801432_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 8,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "SC refers plea to increase State Bar Councils' strength to Attorney General",
-          "desc": "The Supreme Court has asked Attorney General R Venkataramani to examine the latest plea alongside earlier representations seeking more elected members in State Bar Councils",
-          "link": "https://www.business-standard.com/india-news/sc-refers-plea-to-increase-state-bar-councils-strength-to-attorney-general-126120801302_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 9,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Small finance banks' advances to grow 23-25%, cross â‚¹2.5 trillion: Crisil",
-          "desc": "Diversification beyond microfinance is expected to drive faster credit growth at small finance banks in FY27, though deposit mobilisation remains key to sustaining momentum",
-          "link": "https://www.business-standard.com/industry/banking/small-finance-banks-advances-to-grow-23-25-cross-2-5-trillion-crisil-126120801169_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 10,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "SAHI launches free AI assistant Kyro to promote discipline among traders",
-          "desc": "Kyro nudges traders when they reach self-imposed loss, profit and order limits, offers custom indicators without coding, and supports nine regional Indian languages",
-          "link": "https://www.business-standard.com/companies/start-ups/sahi-launches-free-ai-assistant-kyro-to-promote-discipline-among-traders-126120801080_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 11,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Strong consumption growth a key near-term trigger for The Phoenix Mills",
-          "desc": "Robust consumption demand, higher retail rentals and new asset additions are expected to drive growth for The Phoenix Mills, though some brokerages remain cautious on valuations",
-          "link": "https://www.business-standard.com/markets/news/strong-consumption-growth-a-key-near-term-trigger-for-the-phoenix-mills-126120801067_1.html",
-          "isNew": true
-        },
-        {
-          "sr": 12,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "India's sovereign AI ambitions in 2026: What changed and what comes next",
-          "desc": "India's sovereign AI ambitions expanded beyond indigenous models in 2026 to encompass local inference, data sovereignty, computing infrastructure and regulation of foreign AI firms",
-          "link": "https://www.business-standard.com/technology/tech-news/india-s-sovereign-ai-ambitions-in-2026-what-changed-and-what-comes-next-126120800823_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 13,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Should you invest in RBI's new bank bonds? Rules, risks and eligibility",
-          "desc": "The proposed bonds will be unsecured and carry no deposit insurance, while subscriptions will be restricted to qualified institutional buyers",
-          "link": "https://www.business-standard.com/finance/personal-finance/should-you-invest-in-rbi-s-new-bank-bonds-rules-risks-and-eligibility-126120800783_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 14,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Golden Globes 2027 full nominations list: The Odyssey leads with nine nods",
-          "desc": "Christopher Nolan's The Odyssey emerges as the biggest contender at the 84th Golden Globe Awards, with 9 nominations. The nominations were declared ahead of the awards ceremony on Jan 10, 2027",
-          "link": "https://www.business-standard.com/entertainment/golden-globes-nominations-2027-the-odyssey-emerges-as-biggest-contenders-nc-126120800567_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "India Inc's credit resilience to hold in FY27, but risks widening: Ind-Ra",
-          "desc": "Ind-Ra expects corporate credit quality to remain resilient in FY27, but leveraged consumption, margin pressures and infrastructure delays could widen the gap between stronger and weaker companies",
-          "link": "https://www.business-standard.com/industry/news/india-inc-s-credit-resilience-to-hold-in-fy27-but-risks-widening-ind-ra-126120800744_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 16,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "RBI cuts offshore currency defence after rupee's sharp November rally",
-          "desc": "The Reserve Bank of India began to unwind its sizeable currency-market intervention, according to people familiar with the matter, following the rupee's sharp rebound last month.",
-          "link": "https://www.business-standard.com/finance/news/rbi-cuts-offshore-currency-defence-after-rupee-s-sharp-november-rally-126120800652_1.html",
           "isNew": false
         }
       ],
-      "ts": 1796770072747,
+      "ts": 1796800818968,
       "ok": true,
-      "newCount": 11
+      "newCount": 18
     },
     "NEWSLETTER_4": {
       "rows": [
@@ -370,19 +450,9 @@
           "desc": "Buffett could have made more money by investing in stocks instead of buying his home, but he doesn't regret the purchase.",
           "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
           "isNew": false
-        },
-        {
-          "sr": 2,
-          "date": "03 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Warren Buffett’s most valuable money lessons, according to top financial advisors",
-          "desc": "Financial advisors say Buffett’s long-term investing discipline and emotional control remain essential lessons for individual investors.",
-          "link": "https://www.cnbc.com/2026/12/02/warren-buffett-money-lessons-financial-advisors.html",
-          "isNew": false
         }
       ],
-      "ts": 1796770074589,
+      "ts": 1796800820407,
       "ok": true,
       "newCount": 0
     },
@@ -394,31 +464,50 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1796770095832,
+      "ts": 1796800841772,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1796729396456,
-      "ok": false,
-      "error": "HTTP 403"
+      "ts": 1796800843089,
+      "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [
         {
           "sr": 1,
-          "date": "08 Dec 2026",
+          "date": "09 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "US regulators keep Citi under consent orders in blow to turnaround effort",
-          "desc": "Watchdogs told the bank it had not done enough to have punitive measures lifted",
-          "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
+          "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+          "desc": "Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House",
+          "link": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Investors bet on higher interest rates into 2029",
+          "desc": "Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing",
+          "link": "https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "09 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Surging dollar hits lucrative carry trades",
+          "desc": "Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies",
+          "link": "https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1",
           "isNew": true
         }
       ],
-      "ts": 1796770117691,
+      "ts": 1796800845021,
       "ok": true,
-      "newCount": 1
+      "newCount": 3
     },
     "SEBI_0": {
       "rows": [
@@ -3423,7 +3512,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770155161,
+      "ts": 1796800883016,
       "ok": true,
       "newCount": 0
     },
@@ -4051,7 +4140,7 @@
         },
         {
           "sr": 63,
-          "date": "03 Jul 2023",
+          "date": "04 Jul 2023",
           "year": 2023,
           "cat": "Master Circular",
           "title": "Master Circular for Credit Rating Agencies",
@@ -4461,7 +4550,7 @@
         },
         {
           "sr": 104,
-          "date": "10 Apr 2018",
+          "date": "09 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -4471,18 +4560,8 @@
         },
         {
           "sr": 105,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "—",
-          "year": null,
+          "date": "16 Dec 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -4490,9 +4569,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "15 Dec 2016",
+          "year": 2016,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "—",
-          "year": null,
+          "date": "14 Sept 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4501,18 +4590,8 @@
         },
         {
           "sr": 108,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "—",
-          "year": null,
+          "date": "26 May 2015",
+          "year": 2015,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -4520,9 +4599,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "07 May 2015",
+          "year": 2015,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "—",
-          "year": null,
+          "date": "01 Oct 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4531,8 +4620,8 @@
         },
         {
           "sr": 111,
-          "date": "—",
-          "year": null,
+          "date": "20 May 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -4541,8 +4630,8 @@
         },
         {
           "sr": 112,
-          "date": "—",
-          "year": null,
+          "date": "07 Apr 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4551,8 +4640,8 @@
         },
         {
           "sr": 113,
-          "date": "—",
-          "year": null,
+          "date": "11 Sept 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4561,18 +4650,8 @@
         },
         {
           "sr": 114,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "—",
-          "year": null,
+          "date": "17 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4580,9 +4659,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "15 Apr 2013",
+          "year": 2013,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "—",
-          "year": null,
+          "date": "01 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4591,8 +4680,8 @@
         },
         {
           "sr": 117,
-          "date": "—",
-          "year": null,
+          "date": "11 May 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4601,8 +4690,8 @@
         },
         {
           "sr": 118,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4611,8 +4700,8 @@
         },
         {
           "sr": 119,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -4621,8 +4710,8 @@
         },
         {
           "sr": 120,
-          "date": "—",
-          "year": null,
+          "date": "02 Jan 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4631,38 +4720,8 @@
         },
         {
           "sr": 121,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "AML/CFT- Master Circular",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
-          "isNew": false
-        },
-        {
-          "sr": 123,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master circular for Exchange Traded Derivatives",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
-          "isNew": false
-        },
-        {
-          "sr": 124,
-          "date": "—",
-          "year": null,
+          "date": "07 Jan 2011",
+          "year": 2011,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4670,9 +4729,39 @@
           "isNew": false
         },
         {
+          "sr": 122,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "AML/CFT- Master Circular",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
+          "isNew": false
+        },
+        {
+          "sr": 123,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
+          "isNew": false
+        },
+        {
+          "sr": 124,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master circular for Exchange Traded Derivatives",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4770,7 +4859,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770174818,
+      "ts": 1796800903058,
       "ok": true,
       "newCount": 0
     },
@@ -5027,7 +5116,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770177235,
+      "ts": 1796800907090,
       "ok": true,
       "newCount": 0
     },
@@ -8034,7 +8123,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770213450,
+      "ts": 1796800943977,
       "ok": true,
       "newCount": 0
     },
@@ -9231,7 +9320,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770216768,
+      "ts": 1796800949160,
       "ok": true,
       "newCount": 0
     },
@@ -9258,7 +9347,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770218511,
+      "ts": 1796800950918,
       "ok": true,
       "newCount": 0
     },
@@ -12265,7 +12354,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770257276,
+      "ts": 1796800990052,
       "ok": true,
       "newCount": 0
     },
@@ -12542,7 +12631,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770259635,
+      "ts": 1796800993812,
       "ok": true,
       "newCount": 0
     },
@@ -15549,7 +15638,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770262908,
+      "ts": 1796800998111,
       "ok": true,
       "newCount": 0
     },
@@ -15566,7 +15655,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770265068,
+      "ts": 1796801000299,
       "ok": true,
       "newCount": 0
     },
@@ -15773,7 +15862,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770267454,
+      "ts": 1796801002323,
       "ok": true,
       "newCount": 0
     },
@@ -16030,7 +16119,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770276574,
+      "ts": 1796801011855,
       "ok": true,
       "newCount": 0
     },
@@ -19037,7 +19126,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770279379,
+      "ts": 1796801014747,
       "ok": true,
       "newCount": 0
     },
@@ -19224,10 +19313,9 @@
           "link": "https://irdai.gov.in/documents/37343/370706/%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B8%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A4%95%E0%A4%BE%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF+%E0%A4%95%E0%A4%BE+%E0%A4%AA%E0%A5%81%E0%A4%A8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A0%E0%A4%A8+_+RECONSTITUTION+OF+INSURANCE+ADVISORY+COMMITTEE%2C+Feb2021.pdf/df92a42d-c369-21ad-032f-77277a727dc6?version=1.2&t=1688464844931&download=true"
         }
       ],
-      "ts": 1796729590437,
-      "ok": false,
-      "newCount": 0,
-      "error": "This operation was aborted"
+      "ts": 1796801017727,
+      "ok": true,
+      "newCount": 0
     },
     "IRDAI_1": {
       "rows": [
@@ -19432,7 +19520,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770353159,
+      "ts": 1796801020845,
       "ok": true,
       "newCount": 0
     },
@@ -19639,7 +19727,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770356713,
+      "ts": 1796801024026,
       "ok": true,
       "newCount": 0
     },
@@ -19696,7 +19784,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770369069,
+      "ts": 1796801032034,
       "ok": true,
       "newCount": 0
     },
@@ -19737,7 +19825,7 @@
           "date": "29 Aug 2025",
           "year": 2025,
           "cat": "Circular",
-          "title": "Public Notice in the matter of Niveshak Shivir (Hindi) | 3 MB",
+          "title": "Public Notice in the matter of Niveshak Shivir | 3 MB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
           "isNew": false
@@ -19747,13 +19835,13 @@
           "date": "29 Aug 2025",
           "year": 2025,
           "cat": "Circular",
-          "title": "Public Notice in the matter of Niveshak Shivir | 3 MB",
+          "title": "Public Notice in the matter of Niveshak Shivir (Hindi) | 3 MB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-circulars.html#",
           "isNew": false
         }
       ],
-      "ts": 1796770373787,
+      "ts": 1796801036825,
       "ok": true,
       "newCount": 0
     },
@@ -19794,7 +19882,7 @@
           "date": "21 Feb 2024",
           "year": 2024,
           "cat": "Orders",
-          "title": "List of Claim SRNs liable for rejection under rule 7(7) where company has not filed revised VR | 683 KB",
+          "title": "List of Claim SRNs liable for rejection under rule 7(3) where company has not filed any VR | 1 MB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
           "isNew": false
@@ -19804,13 +19892,13 @@
           "date": "21 Feb 2024",
           "year": 2024,
           "cat": "Orders",
-          "title": "List of Claim SRNs liable for rejection under rule 7(3) where company has not filed any VR | 1 MB",
+          "title": "List of Claim SRNs liable for rejection under rule 7(7) where company has not filed revised VR | 683 KB",
           "desc": "",
           "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/notices-and-orders-under-rule-7-3----7-7-.html#",
           "isNew": false
         }
       ],
-      "ts": 1796770379047,
+      "ts": 1796801041612,
       "ok": true,
       "newCount": 0
     },
@@ -19837,7 +19925,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770395402,
+      "ts": 1796801052549,
       "ok": true,
       "newCount": 0
     },
@@ -19850,10 +19938,11 @@
           "cat": "Orders",
           "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf"
+          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "isNew": false
         }
       ],
-      "ts": 1796770414729,
+      "ts": 1796801075267,
       "ok": true,
       "newCount": 0
     },
@@ -19861,15 +19950,56 @@
       "rows": [
         {
           "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
+          "date": "29 Sept 2026",
+          "year": 2026,
           "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
+          "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf"
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 2,
+          "date": "20 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 3,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 4,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 5,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#",
+          "isNew": false
         }
       ],
-      "ts": 1796770433688,
+      "ts": 1796801109573,
       "ok": true,
       "newCount": 0
     },
@@ -19882,10 +20012,11 @@
           "cat": "Orders",
           "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf"
+          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "isNew": false
         }
       ],
-      "ts": 1796770455054,
+      "ts": 1796801127872,
       "ok": true,
       "newCount": 0
     },
@@ -19898,10 +20029,11 @@
           "cat": "Orders",
           "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf"
+          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "isNew": false
         }
       ],
-      "ts": 1796770470826,
+      "ts": 1796801148594,
       "ok": true,
       "newCount": 0
     },
@@ -19968,7 +20100,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770473680,
+      "ts": 1796801151859,
       "ok": true,
       "newCount": 0
     },
@@ -20095,7 +20227,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770475193,
+      "ts": 1796801154930,
       "ok": true,
       "newCount": 0
     },
@@ -20212,7 +20344,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770476698,
+      "ts": 1796801156777,
       "ok": true,
       "newCount": 0
     },
@@ -20339,7 +20471,7 @@
           "isNew": false
         }
       ],
-      "ts": 1796770478214,
+      "ts": 1796801158599,
       "ok": true,
       "newCount": 0
     },
