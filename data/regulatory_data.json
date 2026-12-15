@@ -1,58 +1,30 @@
 {
-  "generatedAt": "2026-12-14T08:29:35.062Z",
+  "generatedAt": "2026-12-15T06:00:29.686Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
         {
           "sr": 1,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "UltraTech Cement announces Rs 13,779-cr expansion plan to meet rising infra demand",
+          "desc": "",
+          "link": "https://indianexpress.com/article/business/ultratech-cement-rs-13779-crore-investment-expand-capacity-11005663/"
+        },
+        {
+          "sr": 2,
           "date": "11 Dec 2026",
           "year": 2026,
           "cat": "News",
           "title": "Tata Sons writes to RBI, says listing plan subject to shareholders’ approval",
           "desc": "",
           "link": "https://indianexpress.com/article/business/companies/tata-sons-ipo-listing-rbi-shareholders-approval-11000662/"
-        },
-        {
-          "sr": 2,
-          "date": "09 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Most banks, fintechs are unaware of quantum technology’s impact: RBI survey",
-          "desc": "",
-          "link": "https://indianexpress.com/article/business/rbi-quantum-threat-survey-only-16-percent-financial-institutions-ready-setu-framework-pqc-10998811/"
-        },
-        {
-          "sr": 3,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "RBI proposes greater transparency in bank loan interest rates",
-          "desc": "",
-          "link": "https://indianexpress.com/article/business/rbi-bank-loan-interest-rate-disclosure-rules-2027-10997413/"
-        },
-        {
-          "sr": 4,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Banks hike deposit rates after RBI&#8217;s repo rate increase",
-          "desc": "",
-          "link": "https://indianexpress.com/article/business/banks-hike-fixed-deposit-rates-up-to-175-bps-after-rbi-repo-rate-hike-to-6-percent-lending-rates-rise-10997237/"
-        },
-        {
-          "sr": 5,
-          "date": "08 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Eight years after its Rs 99,000-crore debt crisis, IL&#038;FS eyes a revival",
-          "desc": "",
-          "link": "https://indianexpress.com/article/business/il-fs-chairman-nagaraju-interview-assets-valuable-future-10996197/"
         }
       ],
-      "ts": 1797132710011,
-      "ok": false,
-      "newCount": 0,
-      "error": "HTTP 403"
+      "ts": 1797313992878,
+      "ok": true,
+      "newCount": 0
     },
     "NEWSLETTER_1": {
       "rows": [
@@ -64,42 +36,12 @@
           "title": "Kotak Mahindra Bank Faces Nationwide Outage; UPI, Net Banking And ATM Services HitDec 14, 2026, 11:14 IST",
           "desc": "",
           "link": "https://www.timesnownews.com/business-economy/companies/kotak-mahindra-bank-faces-nationwide-outage-upi-net-banking-and-atm-services-hit-article-156670491",
-          "isNew": true
-        },
-        {
-          "sr": 2,
-          "date": "12 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "RBI To Hold Repo Rate At 6% Through FY27, Rupee May Strengthen To 90-92: SBI ResearchDec 12, 2026, 16:36 IST",
-          "desc": "",
-          "link": "https://www.timesnownews.com/business-economy/economy/rbi-to-hold-repo-rate-at-6-through-fy27-rupee-may-strengthen-to-90-92-sbi-research-article-156660207",
-          "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "12 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "India, Canada Sign Student And Worker Mobility Pact: Key DetailsDec 12, 2026, 16:47 IST",
-          "desc": "",
-          "link": "https://www.timesnownews.com/business-economy/economy/india-canada-sign-student-and-worker-mobility-pact-key-details-article-156659353",
-          "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "12 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "TVS Motor Sharpens Global Ambitions, Eyes Expansion In Developed Markets And EuropeDec 12, 2026, 11:57 IST",
-          "desc": "",
-          "link": "https://www.timesnownews.com/business-economy/economy/tvs-motor-sharpens-global-ambitions-eyes-expansion-in-developed-markets-and-europe-article-156658678",
           "isNew": false
         }
       ],
-      "ts": 1797236624403,
+      "ts": 1797314001930,
       "ok": true,
-      "newCount": 1
+      "newCount": 0
     },
     "NEWSLETTER_2": {
       "rows": [
@@ -112,19 +54,9 @@
           "desc": "",
           "link": "https://economictimes.indiatimes.com/news/economy/finance/adb-approves-500-million-credit-enhancement-facility-for-infra-bonds/articleshow/136625234.cms",
           "isNew": false
-        },
-        {
-          "sr": 2,
-          "date": "09 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "A Reserve Bank of India-appointed expert committee has proposed 21 recommendations under the SETU framework. These recommendations aim to bolster the financial sector's readiness for risks associated with quantum computing. Financial institutions are encouraged to adopt Quantum Policies and conduct assessments of post-quantum cryptography. A survey revealed significant gaps in preparedness and identified key constraints to transition efforts.",
-          "desc": "",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/rbi-proposes-21-strategic-measures-for-financial-sector-to-combat-quantum-computing-risks/articleshow/136600486.cms",
-          "isNew": false
         }
       ],
-      "ts": 1797236625762,
+      "ts": 1797314004179,
       "ok": true,
       "newCount": 0
     },
@@ -132,82 +64,82 @@
       "rows": [
         {
           "sr": 1,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Kotak Mahindra Bank faces disruption in net banking, app, UPI services",
-          "desc": "The bank said its engineers were working to restore services, with a source indicating that most affected platforms were back online while UPI payments remained disrupted",
-          "link": "https://www.business-standard.com/companies/news/kotak-mahindra-bank-net-banking-app-upi-services-disruption-126121400428_1.html",
+          "title": "Poonawalla Fincorp shares gain 3%, hit 52-week high in weak market",
+          "desc": "The stock price of the non-banking financial company is quoting higher for the fourth straight trading day, surging 7% during the period.",
+          "link": "https://www.business-standard.com/markets/news/poonawalla-fincorp-gains-3-hits-52-week-high-in-weak-market-126121500296_1.html",
           "isNew": true
         },
         {
           "sr": 2,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "SC proposes ex-CJI as sole arbitrator in ₹1 trillion Kalyani family dispute",
-          "desc": "The Supreme Court on Monday proposed appointing a former Chief Justice of India (CJI) as the sole arbitrator to resolve the Rs 1 lakh crore inheritance dispute within the Kalyani family, suggesting th",
-          "link": "https://www.business-standard.com/companies/news/sc-proposes-ex-cji-as-sole-arbitrator-in-1-trillion-kalyani-family-dispute-126121400396_1.html",
+          "title": "KRBL, LT Foods, TCPL, FMCG-linked stocks gain up to 5% on India-US BTA",
+          "desc": "Key agricultural products that are expected to benefit from improved market access include basmati rice, spices, tea, coffee, oilseeds and certain fruits, along with processed food products.",
+          "link": "https://www.business-standard.com/markets/news/krbl-lt-foods-tcpl-agri-linked-stocks-gain-up-to-5-on-india-us-bta-126121500311_1.html",
           "isNew": true
         },
         {
           "sr": 3,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Nifty PSU Bank index slides over 2%, PNB down 4%: What's behind the fall?",
-          "desc": "SBI Securities attributed the sell-off to the Supreme Court's pension revision ruling, which could increase banks' liabilities.",
-          "link": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html",
+          "title": "India-US trade deal could fuel further gains for rupee, says analyst",
+          "desc": "From a currency perspective, we believe the benefits of this agreement could start reflecting in capital flows well before they become visible in the trade numbers.",
+          "link": "https://www.business-standard.com/markets/news/india-us-trade-deal-could-fuel-further-gains-for-rupee-says-analyst-126121500282_1.html",
           "isNew": true
         },
         {
           "sr": 4,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Itel India bets on appliances to diversify business beyond mobile phones",
-          "desc": "The Transsion-owned brand plans to use its network of 130,000 mobile retailers to sell televisions and washing machines, targeting a 20-25% contribution from non-mobile products within two years",
-          "link": "https://www.business-standard.com/companies/news/itel-india-expands-into-appliances-to-diversify-beyond-mobile-phones-126121400331_1.html",
+          "title": "Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?",
+          "desc": "Capital-market stocks surged up to 50% in the Dec quarter, data shows. Here's why Sudeep Shah, tech analyst at SBI Securities expects further upside in Angel One, Motilal Oswal and KFin Technologies.",
+          "link": "https://www.business-standard.com/markets/news/angel-one-motilal-oswal-kfin-technologies-rally-up-to-50-in-dec-quarter-what-charts-say-126121500269_1.html",
           "isNew": true
         },
         {
           "sr": 5,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Multibagger stock Black Box surges 8% on ₹5,000-crore data centre order",
-          "desc": "Black Box shares have delivered 105 per cent on a year-to-date (YTD) basis, while they have added 117 per cent in a year. O",
-          "link": "https://www.business-standard.com/markets/news/multibagger-stock-black-box-share-price-surges-8-on-5-000-crore-data-centre-order-126121400275_1.html",
+          "title": "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
+          "desc": "India's inflation stayed above the RBI's 6 per cent upper tolerance limit for a second month in November, while the record trade deficit added to concerns amid expectations of further rate hikes",
+          "link": "https://www.business-standard.com/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html",
           "isNew": true
         },
         {
           "sr": 6,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Axis Bank, ITC among 3 stocks with bullish chart set-up, says Hitesh Rathi",
-          "desc": "Hitesh Rathi of Angel One flags that ITC stock after a sustained period of downtrend has triggered a price breakout from a downward sloping trendline, suggesting a possible trend change.",
-          "link": "https://www.business-standard.com/markets/news/axis-bank-itc-among-3-stocks-with-bullish-chart-set-up-says-hitesh-rathi-126121400220_1.html",
+          "title": "MFs offload ₹7,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
+          "desc": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
+          "link": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html",
           "isNew": true
         },
         {
           "sr": 7,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Traders see RBI nearing end of rate hikes despite inflation concerns",
-          "desc": "The gap between two- and 10-year swaps is close to inverting, while the one- to five-year spread has already turned negative",
-          "link": "https://www.business-standard.com/economy/news/traders-see-rbi-nearing-end-of-rate-hikes-despite-inflation-concerns-126121400109_1.html",
+          "title": "Kotak Mahindra Bank to double cybersecurity budget as AI attacks rise",
+          "desc": "The lender plans to raise cybersecurity allocation from 10% to 20% of its tech budget over the next year, with more spending focused on cloud security, data protection and safeguards for AI systems",
+          "link": "https://www.business-standard.com/industry/banking/kotak-mahindra-bank-to-double-cybersecurity-budget-as-ai-attacks-rise-126121500136_1.html",
           "isNew": true
         },
         {
           "sr": 8,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Blackstone hires BCG's Gaurav Jindal to lead AI deployment in Asia",
-          "desc": "Jindal, who joined BCG in 2012, was a partner and key member of BCG X, the consulting firm's technology build and design unit",
-          "link": "https://www.business-standard.com/companies/news/blackstone-hires-bcg-s-gaurav-jindal-to-lead-ai-deployment-in-asia-126121400108_1.html",
+          "title": "Dessert brand Creme Castle raises $5 million to expand beyond north India",
+          "desc": "Sharrp Ventures leads the Series A funding round for Creme Castle, whose monthly revenue has grown about tenfold since its seed round in April 2024, as it eyes new markets",
+          "link": "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html",
           "isNew": true
         },
         {
@@ -215,9 +147,9 @@
           "date": "14 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Housing finance natural fit for acquisitions, says Ananya Birla",
-          "desc": "MSME lending and LAP are also of interest, says Ananya Birla, founder and chairperson, Svatantra Microfin",
-          "link": "https://www.business-standard.com/companies/people/housing-finance-natural-fit-for-acquisitions-says-ananya-birla-126121300790_1.html",
+          "title": "Russia behind June cyberattack on UK energy sector, says UK PM Andy Burnham",
+          "desc": "Russia's security service was behind a cyberattack on the UK energy sector in June, British Prime Minister Andy Burnham said Monday, the first time the UK has accused Moscow of targeting its infrastru",
+          "link": "https://www.business-standard.com/world-news/russia-behind-june-cyberattack-on-uk-energy-sector-says-uk-pm-andy-burnham-126121400527_1.html",
           "isNew": true
         },
         {
@@ -225,52 +157,100 @@
           "date": "14 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "AI's easy value has been captured: Premji Invest's TK Kurien",
-          "desc": "Incoming CEO Ravi Kiran Vadapally looks to diversify beyond equity as the $20 billion firm bets on hardware and robotics",
-          "link": "https://www.business-standard.com/companies/news/premji-invest-kurien-ai-investments-ravi-kiran-vadapally-ceo-transition-126121300288_1.html",
+          "title": "State Bank of India sanctions Vodafone Idea loan, other PSBs may follow",
+          "desc": "Vi is seeking ₹35,000 crore in funding to support a ₹45,000 crore capital expenditure programme over the next three years",
+          "link": "https://www.business-standard.com/companies/news/state-bank-of-india-sanctions-vodafone-idea-loan-other-psbs-may-follow-126121401559_1.html",
           "isNew": true
         },
         {
           "sr": 11,
-          "date": "13 Dec 2026",
+          "date": "14 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Kalyani inheritance feud may head for arbitration as mediation fails",
-          "desc": "Gaurishankar and his wife, Rohini Gaurishankar Kalyani said they were willing to negotiate a settlement but wanted the dispute referred to arbitration",
-          "link": "https://www.business-standard.com/companies/news/kalyani-inheritance-feud-may-head-for-arbitration-as-mediation-fails-126121300946_1.html",
-          "isNew": false
+          "title": "Kotak Mahindra Bank may join Apple Pay soon; tech integration underway",
+          "desc": "Kotak Mahindra Bank is now the country's sixth-largest credit card issuer, with 4.95 million cards outstanding as of October 2026",
+          "link": "https://www.business-standard.com/finance/news/kotak-mahindra-bank-may-join-apple-pay-soon-tech-integration-underway-126121401183_1.html",
+          "isNew": true
         },
         {
           "sr": 12,
-          "date": "13 Dec 2026",
+          "date": "14 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "RBI should weigh cooperative principles before licensing more urban banks",
-          "desc": "RBI's new UCB licensing norms favour larger institutions but overlook cooperative principles, raising concerns over financial inclusion, capital stability and regulatory oversight.",
-          "link": "https://www.business-standard.com/opinion/columns/rbi-should-weigh-cooperative-principles-before-licensing-more-urban-banks-126121300894_1.html",
-          "isNew": false
+          "title": "New forex rules may push dollar demand to spot mkt, add pressure on rupee",
+          "desc": "Higher hedging costs under the RBI's revised FERR framework could prompt importers to leave dollar requirements uncovered, shifting demand to the spot market.",
+          "link": "https://www.business-standard.com/finance/news/new-forex-rules-may-push-dollar-demand-to-spot-mkt-add-pressure-on-rupee-126121401534_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 13,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Balanced advantage funds: Avoid chasing the herd, look beyond returns",
+          "desc": "Redemptions have not risen, but fresh investments have slowed sharply. Relative returns are the key reason",
+          "link": "https://www.business-standard.com/finance/personal-finance/balanced-advantage-funds-avoid-chasing-the-herd-look-beyond-returns-126121401499_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 14,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "RBI's AI guidance puts banks' oversight and customer protection in focus",
+          "desc": "RBI's voluntary AI framework calls for board-level oversight, human intervention and safeguards against algorithmic bias, cyber risks and threats from quantum computing.",
+          "link": "https://www.business-standard.com/opinion/editorial/rbi-s-ai-guidance-puts-banks-oversight-and-customer-protection-in-focus-126121401420_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 15,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Tata Sons listing: All eyes on Tata Trusts as battle for 75% vote heats up",
+          "desc": "Trustee alignments across Tata Trusts entities will shape crucial shareholder decision",
+          "link": "https://www.business-standard.com/companies/news/tata-sons-listing-all-eyes-on-tata-trusts-as-battle-for-75-vote-heats-up-126121401395_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 16,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Bank of Baroda, ICICI Bank revise deposit rates following RBI repo hike",
+          "desc": "Bank of Baroda raises interest rates on select retail term deposits by up to 35 basis points, while ICICI Bank offers fixed deposit rates of up to 7.50 per cent to senior citizens.",
+          "link": "https://www.business-standard.com/industry/banking/bank-of-baroda-icici-bank-revise-deposit-rates-following-rbi-repo-hike-126121401337_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 17,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "HSBC launches India's first multi-currency bank account at GIFT City",
+          "desc": "HSBC's Global Money Account and linked debit card allow eligible customers to hold, convert, send, receive and spend in nine foreign currencies through a single account",
+          "link": "https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 18,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Azure, Meta outages underscore need for stronger business continuity plans",
+          "desc": "Experts call for multi-cloud infrastructure, stronger disaster recovery mechanisms and tested backup systems to minimise operational and security risks arising from cloud outages",
+          "link": "https://www.business-standard.com/technology/tech-news/azure-meta-outages-underscore-need-for-stronger-business-continuity-plans-126121401297_1.html",
+          "isNew": true
         }
       ],
-      "ts": 1797236627086,
+      "ts": 1797314005619,
       "ok": true,
-      "newCount": 10
+      "newCount": 18
     },
     "NEWSLETTER_4": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "09 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
-          "desc": "The Club name has gotten its mojo back after previous highs in May gave way to a tough slide into mid-September.",
-          "link": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
-          "isNew": false
-        }
-      ],
-      "ts": 1797236628364,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1797314007160,
+      "ok": true
     },
     "NEWSLETTER_5": {
       "rows": [],
@@ -280,60 +260,40 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797236649404,
+      "ts": 1797314028043,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1797236650661,
+      "ts": 1797314029382,
       "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [
         {
           "sr": 1,
-          "date": "13 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Chip-backed AI debt deals surpass $200bn",
-          "desc": "New asset class to outpace data centre debt in coming years but lenders could be exposed to risk of depreciation",
-          "link": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1",
+          "title": "State Street explores deals for UBS businesses",
+          "desc": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+          "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
           "isNew": true
         },
         {
           "sr": 2,
-          "date": "14 Dec 2026",
+          "date": "15 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "SoftBank bet the house on AI. Now its gamble is under threat",
-          "desc": "Collapsing share prices and credit market warning signs are forcing Masayoshi Son’s Japanese investment group on to the defensive",
-          "link": "https://www.ft.com/content/9a22fea9-e9da-4a3e-b09e-592d91b2d919?syn-25a6b1a6=1",
-          "isNew": true
-        },
-        {
-          "sr": 3,
-          "date": "14 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks",
-          "desc": "Big lenders bet that tech sell-off has run its course with bullish forecasts",
-          "link": "https://www.ft.com/content/4349e327-add7-47de-bdfe-8de83ab09af1?syn-25a6b1a6=1",
-          "isNew": true
-        },
-        {
-          "sr": 4,
-          "date": "14 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Japan Inc reports most bullish sentiment in three decades",
-          "desc": "Bank of Japan’s quarterly business confidence survey notches longest streak of optimism in 25 years",
-          "link": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6=1",
+          "title": "Serbia blast intensifies Europe’s ammunition shortage",
+          "desc": "Arms factory in Baric was one of two major facilities in Europe capable of producing chemicals for shells, mines and attack drones",
+          "link": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078?syn-25a6b1a6=1",
           "isNew": true
         }
       ],
-      "ts": 1797236652324,
+      "ts": 1797314031295,
       "ok": true,
-      "newCount": 4
+      "newCount": 2
     },
     "SEBI_0": {
       "rows": [
@@ -3338,7 +3298,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236689878,
+      "ts": 1797314070784,
       "ok": true,
       "newCount": 0
     },
@@ -3966,7 +3926,7 @@
         },
         {
           "sr": 63,
-          "date": "04 Jul 2023",
+          "date": "03 Jul 2023",
           "year": 2023,
           "cat": "Master Circular",
           "title": "Master Circular for Credit Rating Agencies",
@@ -4376,7 +4336,7 @@
         },
         {
           "sr": 104,
-          "date": "09 Apr 2018",
+          "date": "10 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -4386,18 +4346,8 @@
         },
         {
           "sr": 105,
-          "date": "16 Dec 2016",
-          "year": 2016,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "15 Dec 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4405,9 +4355,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "14 Sept 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4416,18 +4376,8 @@
         },
         {
           "sr": 108,
-          "date": "26 May 2015",
-          "year": 2015,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "07 May 2015",
-          "year": 2015,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4435,9 +4385,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "01 Oct 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4446,8 +4406,8 @@
         },
         {
           "sr": 111,
-          "date": "20 May 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -4456,8 +4416,8 @@
         },
         {
           "sr": 112,
-          "date": "07 Apr 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4466,8 +4426,8 @@
         },
         {
           "sr": 113,
-          "date": "11 Sept 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4476,18 +4436,8 @@
         },
         {
           "sr": 114,
-          "date": "17 Apr 2013",
-          "year": 2013,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "15 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4495,9 +4445,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange - Cash Market",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "01 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4506,8 +4466,8 @@
         },
         {
           "sr": 117,
-          "date": "11 May 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4516,8 +4476,8 @@
         },
         {
           "sr": 118,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4526,8 +4486,8 @@
         },
         {
           "sr": 119,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -4536,8 +4496,8 @@
         },
         {
           "sr": 120,
-          "date": "02 Jan 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4546,18 +4506,8 @@
         },
         {
           "sr": 121,
-          "date": "07 Jan 2011",
-          "year": 2011,
-          "cat": "Master Circular",
-          "title": "Master Circular for Mutual Funds",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "AML/CFT- Master Circular",
           "desc": "",
@@ -4565,9 +4515,9 @@
           "isNew": false
         },
         {
-          "sr": 123,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 122,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4575,9 +4525,9 @@
           "isNew": false
         },
         {
-          "sr": 124,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 123,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master circular for Exchange Traded Derivatives",
           "desc": "",
@@ -4585,9 +4535,19 @@
           "isNew": false
         },
         {
+          "sr": 124,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Mutual Funds",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4596,8 +4556,8 @@
         },
         {
           "sr": 126,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -4606,8 +4566,8 @@
         },
         {
           "sr": 127,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -4616,38 +4576,38 @@
         },
         {
           "sr": 128,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "—",
-          "year": null,
+          "date": "17 Mar 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -4656,36 +4616,36 @@
         },
         {
           "sr": 132,
-          "date": "—",
-          "year": null,
+          "date": "12 Feb 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "—",
-          "year": null,
+          "date": "01 Jan 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "—",
-          "year": null,
+          "date": "19 Dec 2008",
+          "year": 2008,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         }
       ],
-      "ts": 1797236709768,
+      "ts": 1797314103522,
       "ok": true,
       "newCount": 0
     },
@@ -4942,7 +4902,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236712235,
+      "ts": 1797314107188,
       "ok": true,
       "newCount": 0
     },
@@ -4950,6 +4910,16 @@
       "rows": [
         {
           "sr": 1,
+          "date": "14 Dec 2026",
+          "year": 2026,
+          "cat": "Consultation Paper",
+          "title": "Consultation paper on Enhanced Safeguards for Dormant Demat Accounts and Harmonisation of Dormancy Criteria for Demat and Trading Accounts. Click here to provide your comments",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-enhanced-safeguards-for-dormant-demat-accounts-and-harmonisation-of-dormancy-criteria-for-demat-and-trading-accounts-_106280.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "10 Dec 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -4959,7 +4929,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "10 Dec 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -4969,7 +4939,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "25 Nov 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -4979,7 +4949,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "20 Nov 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -4989,7 +4959,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "20 Nov 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -4999,7 +4969,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "06 Nov 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5009,7 +4979,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "22 Oct 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5019,7 +4989,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "14 Oct 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5029,7 +4999,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "13 Oct 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5039,7 +5009,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "15 Sept 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5049,7 +5019,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "12 Sept 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5059,7 +5029,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "11 Sept 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5069,7 +5039,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "09 Sept 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5079,7 +5049,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "03 Sept 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5089,7 +5059,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 16,
           "date": "27 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5099,7 +5069,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 17,
           "date": "21 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5109,7 +5079,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 18,
           "date": "21 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5119,7 +5089,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 19,
           "date": "14 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5129,7 +5099,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 20,
           "date": "14 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5139,7 +5109,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 21,
           "date": "13 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5149,7 +5119,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 22,
           "date": "13 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5159,7 +5129,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 23,
           "date": "11 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5169,7 +5139,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 24,
           "date": "11 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5179,7 +5149,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 25,
           "date": "10 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5189,7 +5159,7 @@
           "isNew": false
         },
         {
-          "sr": 25,
+          "sr": 26,
           "date": "06 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5199,7 +5169,7 @@
           "isNew": false
         },
         {
-          "sr": 26,
+          "sr": 27,
           "date": "06 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5209,7 +5179,7 @@
           "isNew": false
         },
         {
-          "sr": 27,
+          "sr": 28,
           "date": "04 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5219,7 +5189,7 @@
           "isNew": false
         },
         {
-          "sr": 28,
+          "sr": 29,
           "date": "23 Jul 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5229,7 +5199,7 @@
           "isNew": false
         },
         {
-          "sr": 29,
+          "sr": 30,
           "date": "23 Jul 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5239,7 +5209,7 @@
           "isNew": false
         },
         {
-          "sr": 30,
+          "sr": 31,
           "date": "30 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5249,7 +5219,7 @@
           "isNew": false
         },
         {
-          "sr": 31,
+          "sr": 32,
           "date": "23 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5259,7 +5229,7 @@
           "isNew": false
         },
         {
-          "sr": 32,
+          "sr": 33,
           "date": "22 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5269,7 +5239,7 @@
           "isNew": false
         },
         {
-          "sr": 33,
+          "sr": 34,
           "date": "18 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5279,7 +5249,7 @@
           "isNew": false
         },
         {
-          "sr": 34,
+          "sr": 35,
           "date": "11 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5289,7 +5259,7 @@
           "isNew": false
         },
         {
-          "sr": 35,
+          "sr": 36,
           "date": "10 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5299,7 +5269,7 @@
           "isNew": false
         },
         {
-          "sr": 36,
+          "sr": 37,
           "date": "01 Jun 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5309,7 +5279,7 @@
           "isNew": false
         },
         {
-          "sr": 37,
+          "sr": 38,
           "date": "25 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5319,7 +5289,7 @@
           "isNew": false
         },
         {
-          "sr": 38,
+          "sr": 39,
           "date": "21 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5329,7 +5299,7 @@
           "isNew": false
         },
         {
-          "sr": 39,
+          "sr": 40,
           "date": "20 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5339,7 +5309,7 @@
           "isNew": false
         },
         {
-          "sr": 40,
+          "sr": 41,
           "date": "19 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5349,7 +5319,7 @@
           "isNew": false
         },
         {
-          "sr": 41,
+          "sr": 42,
           "date": "18 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5359,7 +5329,7 @@
           "isNew": false
         },
         {
-          "sr": 42,
+          "sr": 43,
           "date": "14 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5369,7 +5339,7 @@
           "isNew": false
         },
         {
-          "sr": 43,
+          "sr": 44,
           "date": "13 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5379,7 +5349,7 @@
           "isNew": false
         },
         {
-          "sr": 44,
+          "sr": 45,
           "date": "13 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5389,7 +5359,7 @@
           "isNew": false
         },
         {
-          "sr": 45,
+          "sr": 46,
           "date": "12 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5399,7 +5369,7 @@
           "isNew": false
         },
         {
-          "sr": 46,
+          "sr": 47,
           "date": "11 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5409,7 +5379,7 @@
           "isNew": false
         },
         {
-          "sr": 47,
+          "sr": 48,
           "date": "11 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5419,7 +5389,7 @@
           "isNew": false
         },
         {
-          "sr": 48,
+          "sr": 49,
           "date": "08 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5429,7 +5399,7 @@
           "isNew": false
         },
         {
-          "sr": 49,
+          "sr": 50,
           "date": "05 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5439,7 +5409,7 @@
           "isNew": false
         },
         {
-          "sr": 50,
+          "sr": 51,
           "date": "04 May 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5449,7 +5419,7 @@
           "isNew": false
         },
         {
-          "sr": 51,
+          "sr": 52,
           "date": "24 Apr 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5459,7 +5429,7 @@
           "isNew": false
         },
         {
-          "sr": 52,
+          "sr": 53,
           "date": "24 Apr 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5469,7 +5439,7 @@
           "isNew": false
         },
         {
-          "sr": 53,
+          "sr": 54,
           "date": "02 Apr 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5479,7 +5449,7 @@
           "isNew": false
         },
         {
-          "sr": 54,
+          "sr": 55,
           "date": "25 Mar 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5489,7 +5459,7 @@
           "isNew": false
         },
         {
-          "sr": 55,
+          "sr": 56,
           "date": "24 Mar 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5499,7 +5469,7 @@
           "isNew": false
         },
         {
-          "sr": 56,
+          "sr": 57,
           "date": "17 Mar 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5509,7 +5479,7 @@
           "isNew": false
         },
         {
-          "sr": 57,
+          "sr": 58,
           "date": "12 Mar 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5519,7 +5489,7 @@
           "isNew": false
         },
         {
-          "sr": 58,
+          "sr": 59,
           "date": "13 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5529,7 +5499,7 @@
           "isNew": false
         },
         {
-          "sr": 59,
+          "sr": 60,
           "date": "13 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5539,7 +5509,7 @@
           "isNew": false
         },
         {
-          "sr": 60,
+          "sr": 61,
           "date": "09 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5549,7 +5519,7 @@
           "isNew": false
         },
         {
-          "sr": 61,
+          "sr": 62,
           "date": "05 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5559,7 +5529,7 @@
           "isNew": false
         },
         {
-          "sr": 62,
+          "sr": 63,
           "date": "05 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5569,7 +5539,7 @@
           "isNew": false
         },
         {
-          "sr": 63,
+          "sr": 64,
           "date": "05 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5579,7 +5549,7 @@
           "isNew": false
         },
         {
-          "sr": 64,
+          "sr": 65,
           "date": "05 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5589,7 +5559,7 @@
           "isNew": false
         },
         {
-          "sr": 65,
+          "sr": 66,
           "date": "04 Feb 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5599,7 +5569,7 @@
           "isNew": false
         },
         {
-          "sr": 66,
+          "sr": 67,
           "date": "19 Jan 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5609,7 +5579,7 @@
           "isNew": false
         },
         {
-          "sr": 67,
+          "sr": 68,
           "date": "16 Jan 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5619,7 +5589,7 @@
           "isNew": false
         },
         {
-          "sr": 68,
+          "sr": 69,
           "date": "16 Jan 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5629,7 +5599,7 @@
           "isNew": false
         },
         {
-          "sr": 69,
+          "sr": 70,
           "date": "09 Jan 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5639,7 +5609,7 @@
           "isNew": false
         },
         {
-          "sr": 70,
+          "sr": 71,
           "date": "06 Jan 2026",
           "year": 2026,
           "cat": "Consultation Paper",
@@ -5649,7 +5619,7 @@
           "isNew": false
         },
         {
-          "sr": 71,
+          "sr": 72,
           "date": "05 Dec 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5659,7 +5629,7 @@
           "isNew": false
         },
         {
-          "sr": 72,
+          "sr": 73,
           "date": "04 Dec 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5669,7 +5639,7 @@
           "isNew": false
         },
         {
-          "sr": 73,
+          "sr": 74,
           "date": "28 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5679,7 +5649,7 @@
           "isNew": false
         },
         {
-          "sr": 74,
+          "sr": 75,
           "date": "25 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5689,7 +5659,7 @@
           "isNew": false
         },
         {
-          "sr": 75,
+          "sr": 76,
           "date": "24 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5699,7 +5669,7 @@
           "isNew": false
         },
         {
-          "sr": 76,
+          "sr": 77,
           "date": "19 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5709,7 +5679,7 @@
           "isNew": false
         },
         {
-          "sr": 77,
+          "sr": 78,
           "date": "13 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5719,7 +5689,7 @@
           "isNew": false
         },
         {
-          "sr": 78,
+          "sr": 79,
           "date": "07 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5729,7 +5699,7 @@
           "isNew": false
         },
         {
-          "sr": 79,
+          "sr": 80,
           "date": "06 Nov 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5739,7 +5709,7 @@
           "isNew": false
         },
         {
-          "sr": 80,
+          "sr": 81,
           "date": "28 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5749,7 +5719,7 @@
           "isNew": false
         },
         {
-          "sr": 81,
+          "sr": 82,
           "date": "27 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5759,7 +5729,7 @@
           "isNew": false
         },
         {
-          "sr": 82,
+          "sr": 83,
           "date": "27 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5769,7 +5739,7 @@
           "isNew": false
         },
         {
-          "sr": 83,
+          "sr": 84,
           "date": "24 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5779,7 +5749,7 @@
           "isNew": false
         },
         {
-          "sr": 84,
+          "sr": 85,
           "date": "23 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5789,7 +5759,7 @@
           "isNew": false
         },
         {
-          "sr": 85,
+          "sr": 86,
           "date": "23 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5799,7 +5769,7 @@
           "isNew": false
         },
         {
-          "sr": 86,
+          "sr": 87,
           "date": "17 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5809,7 +5779,7 @@
           "isNew": false
         },
         {
-          "sr": 87,
+          "sr": 88,
           "date": "08 Oct 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5819,7 +5789,7 @@
           "isNew": false
         },
         {
-          "sr": 88,
+          "sr": 89,
           "date": "22 Sept 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5829,7 +5799,7 @@
           "isNew": false
         },
         {
-          "sr": 89,
+          "sr": 90,
           "date": "19 Sept 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5839,7 +5809,7 @@
           "isNew": false
         },
         {
-          "sr": 90,
+          "sr": 91,
           "date": "12 Sept 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5849,7 +5819,7 @@
           "isNew": false
         },
         {
-          "sr": 91,
+          "sr": 92,
           "date": "22 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5859,7 +5829,7 @@
           "isNew": false
         },
         {
-          "sr": 92,
+          "sr": 93,
           "date": "22 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5869,7 +5839,7 @@
           "isNew": false
         },
         {
-          "sr": 93,
+          "sr": 94,
           "date": "18 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5879,7 +5849,7 @@
           "isNew": false
         },
         {
-          "sr": 94,
+          "sr": 95,
           "date": "18 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5889,7 +5859,7 @@
           "isNew": false
         },
         {
-          "sr": 95,
+          "sr": 96,
           "date": "13 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5899,7 +5869,7 @@
           "isNew": false
         },
         {
-          "sr": 96,
+          "sr": 97,
           "date": "12 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5909,7 +5879,7 @@
           "isNew": false
         },
         {
-          "sr": 97,
+          "sr": 98,
           "date": "12 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5919,7 +5889,7 @@
           "isNew": false
         },
         {
-          "sr": 98,
+          "sr": 99,
           "date": "08 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5929,7 +5899,7 @@
           "isNew": false
         },
         {
-          "sr": 99,
+          "sr": 100,
           "date": "08 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5939,7 +5909,7 @@
           "isNew": false
         },
         {
-          "sr": 100,
+          "sr": 101,
           "date": "08 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5949,7 +5919,7 @@
           "isNew": false
         },
         {
-          "sr": 101,
+          "sr": 102,
           "date": "08 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5959,7 +5929,7 @@
           "isNew": false
         },
         {
-          "sr": 102,
+          "sr": 103,
           "date": "07 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5969,7 +5939,7 @@
           "isNew": false
         },
         {
-          "sr": 103,
+          "sr": 104,
           "date": "07 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5979,7 +5949,7 @@
           "isNew": false
         },
         {
-          "sr": 104,
+          "sr": 105,
           "date": "04 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5989,7 +5959,7 @@
           "isNew": false
         },
         {
-          "sr": 105,
+          "sr": 106,
           "date": "01 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -5999,7 +5969,7 @@
           "isNew": false
         },
         {
-          "sr": 106,
+          "sr": 107,
           "date": "01 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6009,7 +5979,7 @@
           "isNew": false
         },
         {
-          "sr": 107,
+          "sr": 108,
           "date": "01 Aug 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6019,7 +5989,7 @@
           "isNew": false
         },
         {
-          "sr": 108,
+          "sr": 109,
           "date": "31 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6029,7 +5999,7 @@
           "isNew": false
         },
         {
-          "sr": 109,
+          "sr": 110,
           "date": "25 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6039,7 +6009,7 @@
           "isNew": false
         },
         {
-          "sr": 110,
+          "sr": 111,
           "date": "18 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6049,7 +6019,7 @@
           "isNew": false
         },
         {
-          "sr": 111,
+          "sr": 112,
           "date": "16 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6059,7 +6029,7 @@
           "isNew": false
         },
         {
-          "sr": 112,
+          "sr": 113,
           "date": "09 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6069,7 +6039,7 @@
           "isNew": false
         },
         {
-          "sr": 113,
+          "sr": 114,
           "date": "07 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6079,7 +6049,7 @@
           "isNew": false
         },
         {
-          "sr": 114,
+          "sr": 115,
           "date": "03 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6089,7 +6059,7 @@
           "isNew": false
         },
         {
-          "sr": 115,
+          "sr": 116,
           "date": "01 Jul 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6099,7 +6069,7 @@
           "isNew": false
         },
         {
-          "sr": 116,
+          "sr": 117,
           "date": "30 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6109,7 +6079,7 @@
           "isNew": false
         },
         {
-          "sr": 117,
+          "sr": 118,
           "date": "24 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6119,7 +6089,7 @@
           "isNew": false
         },
         {
-          "sr": 118,
+          "sr": 119,
           "date": "20 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6129,7 +6099,7 @@
           "isNew": false
         },
         {
-          "sr": 119,
+          "sr": 120,
           "date": "20 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6139,7 +6109,7 @@
           "isNew": false
         },
         {
-          "sr": 120,
+          "sr": 121,
           "date": "17 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6149,7 +6119,7 @@
           "isNew": false
         },
         {
-          "sr": 121,
+          "sr": 122,
           "date": "16 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6159,7 +6129,7 @@
           "isNew": false
         },
         {
-          "sr": 122,
+          "sr": 123,
           "date": "09 Jun 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6169,7 +6139,7 @@
           "isNew": false
         },
         {
-          "sr": 123,
+          "sr": 124,
           "date": "13 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6179,7 +6149,7 @@
           "isNew": false
         },
         {
-          "sr": 124,
+          "sr": 125,
           "date": "09 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6189,7 +6159,7 @@
           "isNew": false
         },
         {
-          "sr": 125,
+          "sr": 126,
           "date": "09 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6199,7 +6169,7 @@
           "isNew": false
         },
         {
-          "sr": 126,
+          "sr": 127,
           "date": "09 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6209,7 +6179,7 @@
           "isNew": false
         },
         {
-          "sr": 127,
+          "sr": 128,
           "date": "06 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6219,7 +6189,7 @@
           "isNew": false
         },
         {
-          "sr": 128,
+          "sr": 129,
           "date": "02 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6229,7 +6199,7 @@
           "isNew": false
         },
         {
-          "sr": 129,
+          "sr": 130,
           "date": "02 May 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6239,7 +6209,7 @@
           "isNew": false
         },
         {
-          "sr": 130,
+          "sr": 131,
           "date": "30 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6249,7 +6219,7 @@
           "isNew": false
         },
         {
-          "sr": 131,
+          "sr": 132,
           "date": "29 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6259,7 +6229,7 @@
           "isNew": false
         },
         {
-          "sr": 132,
+          "sr": 133,
           "date": "21 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6269,7 +6239,7 @@
           "isNew": false
         },
         {
-          "sr": 133,
+          "sr": 134,
           "date": "21 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6279,7 +6249,7 @@
           "isNew": false
         },
         {
-          "sr": 134,
+          "sr": 135,
           "date": "17 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6289,7 +6259,7 @@
           "isNew": false
         },
         {
-          "sr": 135,
+          "sr": 136,
           "date": "11 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6299,7 +6269,7 @@
           "isNew": false
         },
         {
-          "sr": 136,
+          "sr": 137,
           "date": "11 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6309,7 +6279,7 @@
           "isNew": false
         },
         {
-          "sr": 137,
+          "sr": 138,
           "date": "11 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6319,7 +6289,7 @@
           "isNew": false
         },
         {
-          "sr": 138,
+          "sr": 139,
           "date": "04 Apr 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6329,7 +6299,7 @@
           "isNew": false
         },
         {
-          "sr": 139,
+          "sr": 140,
           "date": "28 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6339,7 +6309,7 @@
           "isNew": false
         },
         {
-          "sr": 140,
+          "sr": 141,
           "date": "27 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6349,7 +6319,7 @@
           "isNew": false
         },
         {
-          "sr": 141,
+          "sr": 142,
           "date": "21 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6359,7 +6329,7 @@
           "isNew": false
         },
         {
-          "sr": 142,
+          "sr": 143,
           "date": "20 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6369,7 +6339,7 @@
           "isNew": false
         },
         {
-          "sr": 143,
+          "sr": 144,
           "date": "20 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6379,7 +6349,7 @@
           "isNew": false
         },
         {
-          "sr": 144,
+          "sr": 145,
           "date": "07 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6389,7 +6359,7 @@
           "isNew": false
         },
         {
-          "sr": 145,
+          "sr": 146,
           "date": "07 Mar 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6399,7 +6369,7 @@
           "isNew": false
         },
         {
-          "sr": 146,
+          "sr": 147,
           "date": "28 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6409,7 +6379,7 @@
           "isNew": false
         },
         {
-          "sr": 147,
+          "sr": 148,
           "date": "24 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6419,7 +6389,7 @@
           "isNew": false
         },
         {
-          "sr": 148,
+          "sr": 149,
           "date": "21 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6429,7 +6399,7 @@
           "isNew": false
         },
         {
-          "sr": 149,
+          "sr": 150,
           "date": "20 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6439,7 +6409,7 @@
           "isNew": false
         },
         {
-          "sr": 150,
+          "sr": 151,
           "date": "18 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6449,7 +6419,7 @@
           "isNew": false
         },
         {
-          "sr": 151,
+          "sr": 152,
           "date": "14 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6459,7 +6429,7 @@
           "isNew": false
         },
         {
-          "sr": 152,
+          "sr": 153,
           "date": "13 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6469,7 +6439,7 @@
           "isNew": false
         },
         {
-          "sr": 153,
+          "sr": 154,
           "date": "12 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6479,7 +6449,7 @@
           "isNew": false
         },
         {
-          "sr": 154,
+          "sr": 155,
           "date": "12 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6489,7 +6459,7 @@
           "isNew": false
         },
         {
-          "sr": 155,
+          "sr": 156,
           "date": "12 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6499,7 +6469,7 @@
           "isNew": false
         },
         {
-          "sr": 156,
+          "sr": 157,
           "date": "11 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6509,7 +6479,7 @@
           "isNew": false
         },
         {
-          "sr": 157,
+          "sr": 158,
           "date": "07 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6519,7 +6489,7 @@
           "isNew": false
         },
         {
-          "sr": 158,
+          "sr": 159,
           "date": "07 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6529,7 +6499,7 @@
           "isNew": false
         },
         {
-          "sr": 159,
+          "sr": 160,
           "date": "07 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6539,7 +6509,7 @@
           "isNew": false
         },
         {
-          "sr": 160,
+          "sr": 161,
           "date": "03 Feb 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6549,7 +6519,7 @@
           "isNew": false
         },
         {
-          "sr": 161,
+          "sr": 162,
           "date": "31 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6559,7 +6529,7 @@
           "isNew": false
         },
         {
-          "sr": 162,
+          "sr": 163,
           "date": "28 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6569,7 +6539,7 @@
           "isNew": false
         },
         {
-          "sr": 163,
+          "sr": 164,
           "date": "22 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6579,7 +6549,7 @@
           "isNew": false
         },
         {
-          "sr": 164,
+          "sr": 165,
           "date": "20 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6589,7 +6559,7 @@
           "isNew": false
         },
         {
-          "sr": 165,
+          "sr": 166,
           "date": "20 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6599,7 +6569,7 @@
           "isNew": false
         },
         {
-          "sr": 166,
+          "sr": 167,
           "date": "14 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6609,7 +6579,7 @@
           "isNew": false
         },
         {
-          "sr": 167,
+          "sr": 168,
           "date": "10 Jan 2025",
           "year": 2025,
           "cat": "Consultation Paper",
@@ -6619,7 +6589,7 @@
           "isNew": false
         },
         {
-          "sr": 168,
+          "sr": 169,
           "date": "17 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6629,7 +6599,7 @@
           "isNew": false
         },
         {
-          "sr": 169,
+          "sr": 170,
           "date": "13 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6639,7 +6609,7 @@
           "isNew": false
         },
         {
-          "sr": 170,
+          "sr": 171,
           "date": "13 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6649,7 +6619,7 @@
           "isNew": false
         },
         {
-          "sr": 171,
+          "sr": 172,
           "date": "13 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6659,7 +6629,7 @@
           "isNew": false
         },
         {
-          "sr": 172,
+          "sr": 173,
           "date": "10 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6669,7 +6639,7 @@
           "isNew": false
         },
         {
-          "sr": 173,
+          "sr": 174,
           "date": "10 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6679,7 +6649,7 @@
           "isNew": false
         },
         {
-          "sr": 174,
+          "sr": 175,
           "date": "06 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6689,7 +6659,7 @@
           "isNew": false
         },
         {
-          "sr": 175,
+          "sr": 176,
           "date": "05 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6699,7 +6669,7 @@
           "isNew": false
         },
         {
-          "sr": 176,
+          "sr": 177,
           "date": "05 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6709,7 +6679,7 @@
           "isNew": false
         },
         {
-          "sr": 177,
+          "sr": 178,
           "date": "05 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6719,7 +6689,7 @@
           "isNew": false
         },
         {
-          "sr": 178,
+          "sr": 179,
           "date": "03 Dec 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6729,7 +6699,7 @@
           "isNew": false
         },
         {
-          "sr": 179,
+          "sr": 180,
           "date": "22 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6739,7 +6709,7 @@
           "isNew": false
         },
         {
-          "sr": 180,
+          "sr": 181,
           "date": "22 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6749,7 +6719,7 @@
           "isNew": false
         },
         {
-          "sr": 181,
+          "sr": 182,
           "date": "19 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6759,7 +6729,7 @@
           "isNew": false
         },
         {
-          "sr": 182,
+          "sr": 183,
           "date": "13 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6769,7 +6739,7 @@
           "isNew": false
         },
         {
-          "sr": 183,
+          "sr": 184,
           "date": "13 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6779,7 +6749,7 @@
           "isNew": false
         },
         {
-          "sr": 184,
+          "sr": 185,
           "date": "13 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6789,7 +6759,7 @@
           "isNew": false
         },
         {
-          "sr": 185,
+          "sr": 186,
           "date": "12 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6799,7 +6769,7 @@
           "isNew": false
         },
         {
-          "sr": 186,
+          "sr": 187,
           "date": "11 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6809,7 +6779,7 @@
           "isNew": false
         },
         {
-          "sr": 187,
+          "sr": 188,
           "date": "09 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6819,7 +6789,7 @@
           "isNew": false
         },
         {
-          "sr": 188,
+          "sr": 189,
           "date": "06 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6829,7 +6799,7 @@
           "isNew": false
         },
         {
-          "sr": 189,
+          "sr": 190,
           "date": "04 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6839,7 +6809,7 @@
           "isNew": false
         },
         {
-          "sr": 190,
+          "sr": 191,
           "date": "01 Nov 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6849,7 +6819,7 @@
           "isNew": false
         },
         {
-          "sr": 191,
+          "sr": 192,
           "date": "31 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6859,7 +6829,7 @@
           "isNew": false
         },
         {
-          "sr": 192,
+          "sr": 193,
           "date": "31 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6869,7 +6839,7 @@
           "isNew": false
         },
         {
-          "sr": 193,
+          "sr": 194,
           "date": "30 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6879,7 +6849,7 @@
           "isNew": false
         },
         {
-          "sr": 194,
+          "sr": 195,
           "date": "30 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6889,7 +6859,7 @@
           "isNew": false
         },
         {
-          "sr": 195,
+          "sr": 196,
           "date": "30 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6899,7 +6869,7 @@
           "isNew": false
         },
         {
-          "sr": 196,
+          "sr": 197,
           "date": "30 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6909,7 +6879,7 @@
           "isNew": false
         },
         {
-          "sr": 197,
+          "sr": 198,
           "date": "30 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6919,7 +6889,7 @@
           "isNew": false
         },
         {
-          "sr": 198,
+          "sr": 199,
           "date": "28 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6929,7 +6899,7 @@
           "isNew": false
         },
         {
-          "sr": 199,
+          "sr": 200,
           "date": "24 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6939,7 +6909,7 @@
           "isNew": false
         },
         {
-          "sr": 200,
+          "sr": 201,
           "date": "22 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6949,7 +6919,7 @@
           "isNew": false
         },
         {
-          "sr": 201,
+          "sr": 202,
           "date": "16 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6959,7 +6929,7 @@
           "isNew": false
         },
         {
-          "sr": 202,
+          "sr": 203,
           "date": "08 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6969,7 +6939,7 @@
           "isNew": false
         },
         {
-          "sr": 203,
+          "sr": 204,
           "date": "04 Oct 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6979,7 +6949,7 @@
           "isNew": false
         },
         {
-          "sr": 204,
+          "sr": 205,
           "date": "27 Sept 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6989,7 +6959,7 @@
           "isNew": false
         },
         {
-          "sr": 205,
+          "sr": 206,
           "date": "26 Sept 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -6999,7 +6969,7 @@
           "isNew": false
         },
         {
-          "sr": 206,
+          "sr": 207,
           "date": "24 Sept 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7009,7 +6979,7 @@
           "isNew": false
         },
         {
-          "sr": 207,
+          "sr": 208,
           "date": "20 Sept 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7019,7 +6989,7 @@
           "isNew": false
         },
         {
-          "sr": 208,
+          "sr": 209,
           "date": "30 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7029,7 +6999,7 @@
           "isNew": false
         },
         {
-          "sr": 209,
+          "sr": 210,
           "date": "29 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7039,7 +7009,7 @@
           "isNew": false
         },
         {
-          "sr": 210,
+          "sr": 211,
           "date": "29 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7049,7 +7019,7 @@
           "isNew": false
         },
         {
-          "sr": 211,
+          "sr": 212,
           "date": "28 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7059,7 +7029,7 @@
           "isNew": false
         },
         {
-          "sr": 212,
+          "sr": 213,
           "date": "28 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7069,7 +7039,7 @@
           "isNew": false
         },
         {
-          "sr": 213,
+          "sr": 214,
           "date": "22 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7079,7 +7049,7 @@
           "isNew": false
         },
         {
-          "sr": 214,
+          "sr": 215,
           "date": "21 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7089,7 +7059,7 @@
           "isNew": false
         },
         {
-          "sr": 215,
+          "sr": 216,
           "date": "20 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7099,7 +7069,7 @@
           "isNew": false
         },
         {
-          "sr": 216,
+          "sr": 217,
           "date": "17 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7109,7 +7079,7 @@
           "isNew": false
         },
         {
-          "sr": 217,
+          "sr": 218,
           "date": "16 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7119,7 +7089,7 @@
           "isNew": false
         },
         {
-          "sr": 218,
+          "sr": 219,
           "date": "16 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7129,7 +7099,7 @@
           "isNew": false
         },
         {
-          "sr": 219,
+          "sr": 220,
           "date": "16 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7139,7 +7109,7 @@
           "isNew": false
         },
         {
-          "sr": 220,
+          "sr": 221,
           "date": "09 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7149,7 +7119,7 @@
           "isNew": false
         },
         {
-          "sr": 221,
+          "sr": 222,
           "date": "08 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7159,7 +7129,7 @@
           "isNew": false
         },
         {
-          "sr": 222,
+          "sr": 223,
           "date": "06 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7169,7 +7139,7 @@
           "isNew": false
         },
         {
-          "sr": 223,
+          "sr": 224,
           "date": "06 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7179,7 +7149,7 @@
           "isNew": false
         },
         {
-          "sr": 224,
+          "sr": 225,
           "date": "05 Aug 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7189,7 +7159,7 @@
           "isNew": false
         },
         {
-          "sr": 225,
+          "sr": 226,
           "date": "30 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7199,7 +7169,7 @@
           "isNew": false
         },
         {
-          "sr": 226,
+          "sr": 227,
           "date": "30 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7209,7 +7179,7 @@
           "isNew": false
         },
         {
-          "sr": 227,
+          "sr": 228,
           "date": "29 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7219,7 +7189,7 @@
           "isNew": false
         },
         {
-          "sr": 228,
+          "sr": 229,
           "date": "25 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7229,7 +7199,7 @@
           "isNew": false
         },
         {
-          "sr": 229,
+          "sr": 230,
           "date": "22 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7239,7 +7209,7 @@
           "isNew": false
         },
         {
-          "sr": 230,
+          "sr": 231,
           "date": "16 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7249,7 +7219,7 @@
           "isNew": false
         },
         {
-          "sr": 231,
+          "sr": 232,
           "date": "16 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7259,7 +7229,7 @@
           "isNew": false
         },
         {
-          "sr": 232,
+          "sr": 233,
           "date": "09 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7269,7 +7239,7 @@
           "isNew": false
         },
         {
-          "sr": 233,
+          "sr": 234,
           "date": "05 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7279,7 +7249,7 @@
           "isNew": false
         },
         {
-          "sr": 234,
+          "sr": 235,
           "date": "01 Jul 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7289,7 +7259,7 @@
           "isNew": false
         },
         {
-          "sr": 235,
+          "sr": 236,
           "date": "28 Jun 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7299,7 +7269,7 @@
           "isNew": false
         },
         {
-          "sr": 236,
+          "sr": 237,
           "date": "26 Jun 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7309,7 +7279,7 @@
           "isNew": false
         },
         {
-          "sr": 237,
+          "sr": 238,
           "date": "08 Jun 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7319,7 +7289,7 @@
           "isNew": false
         },
         {
-          "sr": 238,
+          "sr": 239,
           "date": "07 Jun 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7329,7 +7299,7 @@
           "isNew": false
         },
         {
-          "sr": 239,
+          "sr": 240,
           "date": "05 Jun 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7339,7 +7309,7 @@
           "isNew": false
         },
         {
-          "sr": 240,
+          "sr": 241,
           "date": "23 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7349,7 +7319,7 @@
           "isNew": false
         },
         {
-          "sr": 241,
+          "sr": 242,
           "date": "22 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7359,7 +7329,7 @@
           "isNew": false
         },
         {
-          "sr": 242,
+          "sr": 243,
           "date": "21 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7369,7 +7339,7 @@
           "isNew": false
         },
         {
-          "sr": 243,
+          "sr": 244,
           "date": "17 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7379,7 +7349,7 @@
           "isNew": false
         },
         {
-          "sr": 244,
+          "sr": 245,
           "date": "09 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7389,7 +7359,7 @@
           "isNew": false
         },
         {
-          "sr": 245,
+          "sr": 246,
           "date": "09 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7399,7 +7369,7 @@
           "isNew": false
         },
         {
-          "sr": 246,
+          "sr": 247,
           "date": "09 May 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7409,7 +7379,7 @@
           "isNew": false
         },
         {
-          "sr": 247,
+          "sr": 248,
           "date": "19 Apr 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7419,7 +7389,7 @@
           "isNew": false
         },
         {
-          "sr": 248,
+          "sr": 249,
           "date": "05 Apr 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7429,7 +7399,7 @@
           "isNew": false
         },
         {
-          "sr": 249,
+          "sr": 250,
           "date": "19 Mar 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7439,7 +7409,7 @@
           "isNew": false
         },
         {
-          "sr": 250,
+          "sr": 251,
           "date": "08 Mar 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7449,7 +7419,7 @@
           "isNew": false
         },
         {
-          "sr": 251,
+          "sr": 252,
           "date": "27 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7459,7 +7429,7 @@
           "isNew": false
         },
         {
-          "sr": 252,
+          "sr": 253,
           "date": "23 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7469,7 +7439,7 @@
           "isNew": false
         },
         {
-          "sr": 253,
+          "sr": 254,
           "date": "15 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7479,7 +7449,7 @@
           "isNew": false
         },
         {
-          "sr": 254,
+          "sr": 255,
           "date": "07 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7489,7 +7459,7 @@
           "isNew": false
         },
         {
-          "sr": 255,
+          "sr": 256,
           "date": "07 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7499,7 +7469,7 @@
           "isNew": false
         },
         {
-          "sr": 256,
+          "sr": 257,
           "date": "02 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7509,7 +7479,7 @@
           "isNew": false
         },
         {
-          "sr": 257,
+          "sr": 258,
           "date": "02 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7519,7 +7489,7 @@
           "isNew": false
         },
         {
-          "sr": 258,
+          "sr": 259,
           "date": "02 Feb 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7529,7 +7499,7 @@
           "isNew": false
         },
         {
-          "sr": 259,
+          "sr": 260,
           "date": "19 Jan 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7539,7 +7509,7 @@
           "isNew": false
         },
         {
-          "sr": 260,
+          "sr": 261,
           "date": "12 Jan 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7549,7 +7519,7 @@
           "isNew": false
         },
         {
-          "sr": 261,
+          "sr": 262,
           "date": "11 Jan 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7559,7 +7529,7 @@
           "isNew": false
         },
         {
-          "sr": 262,
+          "sr": 263,
           "date": "10 Jan 2024",
           "year": 2024,
           "cat": "Consultation Paper",
@@ -7569,7 +7539,7 @@
           "isNew": false
         },
         {
-          "sr": 263,
+          "sr": 264,
           "date": "28 Dec 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7579,7 +7549,7 @@
           "isNew": false
         },
         {
-          "sr": 264,
+          "sr": 265,
           "date": "22 Dec 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7589,7 +7559,7 @@
           "isNew": false
         },
         {
-          "sr": 265,
+          "sr": 266,
           "date": "09 Dec 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7599,7 +7569,7 @@
           "isNew": false
         },
         {
-          "sr": 266,
+          "sr": 267,
           "date": "09 Dec 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7609,7 +7579,7 @@
           "isNew": false
         },
         {
-          "sr": 267,
+          "sr": 268,
           "date": "28 Nov 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7619,7 +7589,7 @@
           "isNew": false
         },
         {
-          "sr": 268,
+          "sr": 269,
           "date": "24 Nov 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7629,7 +7599,7 @@
           "isNew": false
         },
         {
-          "sr": 269,
+          "sr": 270,
           "date": "31 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7639,7 +7609,7 @@
           "isNew": false
         },
         {
-          "sr": 270,
+          "sr": 271,
           "date": "31 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7649,7 +7619,7 @@
           "isNew": false
         },
         {
-          "sr": 271,
+          "sr": 272,
           "date": "29 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7659,7 +7629,7 @@
           "isNew": false
         },
         {
-          "sr": 272,
+          "sr": 273,
           "date": "25 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7669,7 +7639,7 @@
           "isNew": false
         },
         {
-          "sr": 273,
+          "sr": 274,
           "date": "25 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7679,7 +7649,7 @@
           "isNew": false
         },
         {
-          "sr": 274,
+          "sr": 275,
           "date": "25 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7689,7 +7659,7 @@
           "isNew": false
         },
         {
-          "sr": 275,
+          "sr": 276,
           "date": "22 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7699,7 +7669,7 @@
           "isNew": false
         },
         {
-          "sr": 276,
+          "sr": 277,
           "date": "14 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7709,7 +7679,7 @@
           "isNew": false
         },
         {
-          "sr": 277,
+          "sr": 278,
           "date": "10 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7719,7 +7689,7 @@
           "isNew": false
         },
         {
-          "sr": 278,
+          "sr": 279,
           "date": "01 Aug 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7729,7 +7699,7 @@
           "isNew": false
         },
         {
-          "sr": 279,
+          "sr": 280,
           "date": "21 Jul 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7739,7 +7709,7 @@
           "isNew": false
         },
         {
-          "sr": 280,
+          "sr": 281,
           "date": "20 Jul 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7749,7 +7719,7 @@
           "isNew": false
         },
         {
-          "sr": 281,
+          "sr": 282,
           "date": "05 Jul 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7759,7 +7729,7 @@
           "isNew": false
         },
         {
-          "sr": 282,
+          "sr": 283,
           "date": "04 Jul 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7769,7 +7739,7 @@
           "isNew": false
         },
         {
-          "sr": 283,
+          "sr": 284,
           "date": "01 Jun 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7779,7 +7749,7 @@
           "isNew": false
         },
         {
-          "sr": 284,
+          "sr": 285,
           "date": "01 Jun 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7789,7 +7759,7 @@
           "isNew": false
         },
         {
-          "sr": 285,
+          "sr": 286,
           "date": "31 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7799,7 +7769,7 @@
           "isNew": false
         },
         {
-          "sr": 286,
+          "sr": 287,
           "date": "23 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7809,7 +7779,7 @@
           "isNew": false
         },
         {
-          "sr": 287,
+          "sr": 288,
           "date": "20 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7819,7 +7789,7 @@
           "isNew": false
         },
         {
-          "sr": 288,
+          "sr": 289,
           "date": "20 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7829,7 +7799,7 @@
           "isNew": false
         },
         {
-          "sr": 289,
+          "sr": 290,
           "date": "20 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7839,7 +7809,7 @@
           "isNew": false
         },
         {
-          "sr": 290,
+          "sr": 291,
           "date": "19 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7849,7 +7819,7 @@
           "isNew": false
         },
         {
-          "sr": 291,
+          "sr": 292,
           "date": "19 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7859,7 +7829,7 @@
           "isNew": false
         },
         {
-          "sr": 292,
+          "sr": 293,
           "date": "19 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7869,7 +7839,7 @@
           "isNew": false
         },
         {
-          "sr": 293,
+          "sr": 294,
           "date": "18 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7879,7 +7849,7 @@
           "isNew": false
         },
         {
-          "sr": 294,
+          "sr": 295,
           "date": "18 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7889,7 +7859,7 @@
           "isNew": false
         },
         {
-          "sr": 295,
+          "sr": 296,
           "date": "18 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7899,7 +7869,7 @@
           "isNew": false
         },
         {
-          "sr": 296,
+          "sr": 297,
           "date": "18 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7909,7 +7879,7 @@
           "isNew": false
         },
         {
-          "sr": 297,
+          "sr": 298,
           "date": "18 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7919,7 +7889,7 @@
           "isNew": false
         },
         {
-          "sr": 298,
+          "sr": 299,
           "date": "16 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7929,7 +7899,7 @@
           "isNew": false
         },
         {
-          "sr": 299,
+          "sr": 300,
           "date": "16 May 2023",
           "year": 2023,
           "cat": "Consultation Paper",
@@ -7937,21 +7907,11 @@
           "desc": "",
           "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2023/consultation-paper-on-expanding-definition-of-qualified-institutional-buyers-for-debt-securities_71230.html",
           "isNew": false
-        },
-        {
-          "sr": 300,
-          "date": "12 May 2023",
-          "year": 2023,
-          "cat": "Consultation Paper",
-          "title": "Consultation paper on Delisting of Non-Convertible Debt Securities",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/may-2023/consultation-paper-on-delisting-of-non-convertible-debt-securities_71151.html",
-          "isNew": false
         }
       ],
-      "ts": 1797236749104,
+      "ts": 1797314157597,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "SEBI_4": {
       "rows": [
@@ -9146,7 +9106,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236753508,
+      "ts": 1797314162466,
       "ok": true,
       "newCount": 0
     },
@@ -9173,7 +9133,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236755288,
+      "ts": 1797314164343,
       "ok": true,
       "newCount": 0
     },
@@ -12180,7 +12140,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236798536,
+      "ts": 1797314223300,
       "ok": true,
       "newCount": 0
     },
@@ -12467,7 +12427,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236800983,
+      "ts": 1797314226423,
       "ok": true,
       "newCount": 0
     },
@@ -15474,7 +15434,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236803429,
+      "ts": 1797314231101,
       "ok": true,
       "newCount": 0
     },
@@ -15491,7 +15451,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236805931,
+      "ts": 1797314234666,
       "ok": true,
       "newCount": 0
     },
@@ -15698,7 +15658,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236808261,
+      "ts": 1797314237389,
       "ok": true,
       "newCount": 0
     },
@@ -15955,7 +15915,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236818024,
+      "ts": 1797314246997,
       "ok": true,
       "newCount": 0
     },
@@ -15963,12 +15923,12 @@
       "rows": [
         {
           "sr": 1,
-          "date": "11 Dec 2026",
+          "date": "14/12/2026\n                                                            \n                                                                \n                                                            \n                                                            (332.12 KB)",
           "year": 2026,
           "cat": "Circular",
-          "title": "Framework for Issuance of Depository Receipts on Units of REITs",
+          "title": "Suspension of trading in Listed Companies having fundamental issues relating to their existence, financial position, performance, ownership and governance",
           "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/circular/2026-11/Real_Estate_Investment_Trusts_REITs_Circular_20261112182109.pdf",
+          "link": "https://nsearchives.nseindia.in//web/circular/2026-12/Suspension_of_trading_in_Listed_Companies_20261214185013.pdf",
           "isNew": false
         },
         {
@@ -15983,6 +15943,16 @@
         },
         {
           "sr": 3,
+          "date": "11 Dec 2026",
+          "year": 2026,
+          "cat": "Circular",
+          "title": "Framework for Issuance of Depository Receipts on Units of REITs",
+          "desc": "",
+          "link": "https://nsearchives.nseindia.in//web/circular/2026-11/Real_Estate_Investment_Trusts_REITs_Circular_20261112182109.pdf",
+          "isNew": false
+        },
+        {
+          "sr": 4,
           "date": "11 Apr 2026",
           "year": 2026,
           "cat": "Circular",
@@ -15992,7 +15962,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "21/10/2026\n                                                            \n                                                                \n                                                            \n                                                            (278.71 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16002,7 +15972,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "14/10/2026\n                                                            \n                                                                \n                                                            \n                                                            (184.12 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16012,7 +15982,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "25/08/2026\n                                                            \n                                                                \n                                                            \n                                                            (134.06 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16022,7 +15992,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "08 Jul 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16032,7 +16002,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "07 Jul 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16042,7 +16012,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "07 Mar 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16052,7 +16022,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "19/06/2026\n                                                            \n                                                                \n                                                            \n                                                            (286.65 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16062,7 +16032,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "06 Dec 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16072,7 +16042,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "06 Jan 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16082,7 +16052,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "29/05/2026\n                                                            \n                                                                \n                                                            \n                                                            (186.79 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16092,23 +16062,13 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "05 Apr 2026",
           "year": 2026,
           "cat": "Circular",
           "title": "Update of single filing system through API-based integration between Stock Exchanges",
           "desc": "",
           "link": "https://nsearchives.nseindia.in//web/circular/2026-05/API_BASED_CIRCULAR_20260504194836.pdf",
-          "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "05 Apr 2026",
-          "year": 2026,
-          "cat": "Circular",
-          "title": "Filing of disclosures in XBRL format under Regulation 7(2) and Regulation 7(3) of SEBI (Prohibition of Insider Trading) Regulations, 2015",
-          "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/circular/2026-05/Prohibition_of_Insider_Trading_20260504195923.pdf",
           "isNew": false
         },
         {
@@ -16123,6 +16083,16 @@
         },
         {
           "sr": 17,
+          "date": "05 Apr 2026",
+          "year": 2026,
+          "cat": "Circular",
+          "title": "Filing of disclosures in XBRL format under Regulation 7(2) and Regulation 7(3) of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "desc": "",
+          "link": "https://nsearchives.nseindia.in//web/circular/2026-05/Prohibition_of_Insider_Trading_20260504195923.pdf",
+          "isNew": false
+        },
+        {
+          "sr": 18,
           "date": "30/04/2026\n                                                            \n                                                                \n                                                            \n                                                            (195.36 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16132,7 +16102,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 19,
           "date": "24/04/2026\n                                                            \n                                                                \n                                                            \n                                                            (181.66 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16142,7 +16112,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 20,
           "date": "20/04/2026\n                                                            \n                                                                \n                                                            \n                                                            (181.53 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16152,7 +16122,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 21,
           "date": "04 Oct 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16162,7 +16132,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 22,
           "date": "04 Jul 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16172,7 +16142,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 23,
           "date": "30/03/2026\n                                                            \n                                                                \n                                                            \n                                                            (165.27 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16182,7 +16152,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 24,
           "date": "03 Jun 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16192,7 +16162,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 25,
           "date": "20/02/2026\n                                                            \n                                                                \n                                                            \n                                                            (147.09 KB)",
           "year": 2026,
           "cat": "Circular",
@@ -16202,7 +16172,7 @@
           "isNew": false
         },
         {
-          "sr": 25,
+          "sr": 26,
           "date": "02 Mar 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16212,7 +16182,7 @@
           "isNew": false
         },
         {
-          "sr": 26,
+          "sr": 27,
           "date": "01 Feb 2026",
           "year": 2026,
           "cat": "Circular",
@@ -16222,7 +16192,7 @@
           "isNew": false
         },
         {
-          "sr": 27,
+          "sr": 28,
           "date": "14/10/2025\n                                                            \n                                                                \n                                                            \n                                                            (900.09 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16232,7 +16202,7 @@
           "isNew": false
         },
         {
-          "sr": 28,
+          "sr": 29,
           "date": "10 Sept 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16242,7 +16212,7 @@
           "isNew": false
         },
         {
-          "sr": 29,
+          "sr": 30,
           "date": "09 Dec 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16252,7 +16222,7 @@
           "isNew": false
         },
         {
-          "sr": 30,
+          "sr": 31,
           "date": "09 Apr 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16262,7 +16232,7 @@
           "isNew": false
         },
         {
-          "sr": 31,
+          "sr": 32,
           "date": "26/08/2025\n                                                            \n                                                                \n                                                            \n                                                            (417.90 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16272,7 +16242,7 @@
           "isNew": false
         },
         {
-          "sr": 32,
+          "sr": 33,
           "date": "08 Dec 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16282,7 +16252,7 @@
           "isNew": false
         },
         {
-          "sr": 33,
+          "sr": 34,
           "date": "08 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16292,7 +16262,7 @@
           "isNew": false
         },
         {
-          "sr": 34,
+          "sr": 35,
           "date": "31/07/2025\n                                                            \n                                                                \n                                                            \n                                                            (518.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16302,7 +16272,7 @@
           "isNew": false
         },
         {
-          "sr": 35,
+          "sr": 36,
           "date": "23/07/2025\n                                                            \n                                                                \n                                                            \n                                                            (1.84 MB)",
           "year": 2025,
           "cat": "Circular",
@@ -16312,7 +16282,7 @@
           "isNew": false
         },
         {
-          "sr": 36,
+          "sr": 37,
           "date": "07 Jul 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16322,7 +16292,7 @@
           "isNew": false
         },
         {
-          "sr": 37,
+          "sr": 38,
           "date": "26/06/2025\n                                                            \n                                                                \n                                                            \n                                                            (1.65 MB)",
           "year": 2025,
           "cat": "Circular",
@@ -16332,7 +16302,7 @@
           "isNew": false
         },
         {
-          "sr": 38,
+          "sr": 39,
           "date": "05 Aug 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16342,7 +16312,7 @@
           "isNew": false
         },
         {
-          "sr": 39,
+          "sr": 40,
           "date": "05 Aug 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16352,7 +16322,7 @@
           "isNew": false
         },
         {
-          "sr": 40,
+          "sr": 41,
           "date": "05 Jul 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16362,7 +16332,7 @@
           "isNew": false
         },
         {
-          "sr": 41,
+          "sr": 42,
           "date": "30/04/2025\n                                                            \n                                                                \n                                                            \n                                                            (4.13 MB)",
           "year": 2025,
           "cat": "Circular",
@@ -16372,7 +16342,7 @@
           "isNew": false
         },
         {
-          "sr": 42,
+          "sr": 43,
           "date": "25/04/2025\n                                                            \n                                                                \n                                                            \n                                                            (265.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16382,7 +16352,7 @@
           "isNew": false
         },
         {
-          "sr": 43,
+          "sr": 44,
           "date": "23/04/2025\n                                                            \n                                                                \n                                                            \n                                                            (70.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16392,7 +16362,7 @@
           "isNew": false
         },
         {
-          "sr": 44,
+          "sr": 45,
           "date": "21/04/2025\n                                                            \n                                                                \n                                                            \n                                                            (143.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16402,7 +16372,7 @@
           "isNew": false
         },
         {
-          "sr": 45,
+          "sr": 46,
           "date": "04 Aug 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16412,7 +16382,7 @@
           "isNew": false
         },
         {
-          "sr": 46,
+          "sr": 47,
           "date": "04 Feb 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16422,7 +16392,7 @@
           "isNew": false
         },
         {
-          "sr": 47,
+          "sr": 48,
           "date": "04 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16432,7 +16402,7 @@
           "isNew": false
         },
         {
-          "sr": 48,
+          "sr": 49,
           "date": "04 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16442,7 +16412,7 @@
           "isNew": false
         },
         {
-          "sr": 49,
+          "sr": 50,
           "date": "04 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16452,7 +16422,7 @@
           "isNew": false
         },
         {
-          "sr": 50,
+          "sr": 51,
           "date": "04 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16462,7 +16432,7 @@
           "isNew": false
         },
         {
-          "sr": 51,
+          "sr": 52,
           "date": "21/03/2025\n                                                            \n                                                                \n                                                            \n                                                            (726.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16472,7 +16442,7 @@
           "isNew": false
         },
         {
-          "sr": 52,
+          "sr": 53,
           "date": "20/03/2025\n                                                            \n                                                                \n                                                            \n                                                            (167.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16482,7 +16452,7 @@
           "isNew": false
         },
         {
-          "sr": 53,
+          "sr": 54,
           "date": "20/03/2025\n                                                            \n                                                                \n                                                            \n                                                            (131.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16492,7 +16462,7 @@
           "isNew": false
         },
         {
-          "sr": 54,
+          "sr": 55,
           "date": "15/03/2025\n                                                            \n                                                                \n                                                            \n                                                            (228.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16502,7 +16472,7 @@
           "isNew": false
         },
         {
-          "sr": 55,
+          "sr": 56,
           "date": "13/03/2025\n                                                            \n                                                                \n                                                            \n                                                            (530.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16512,7 +16482,7 @@
           "isNew": false
         },
         {
-          "sr": 56,
+          "sr": 57,
           "date": "03 Dec 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16522,7 +16492,7 @@
           "isNew": false
         },
         {
-          "sr": 57,
+          "sr": 58,
           "date": "28/02/2025\n                                                            \n                                                                \n                                                            \n                                                            (1.00 MB)",
           "year": 2025,
           "cat": "Circular",
@@ -16532,7 +16502,7 @@
           "isNew": false
         },
         {
-          "sr": 58,
+          "sr": 59,
           "date": "28/02/2025\n                                                            \n                                                                \n                                                            \n                                                            (182.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16542,7 +16512,7 @@
           "isNew": false
         },
         {
-          "sr": 59,
+          "sr": 60,
           "date": "28/02/2025\n                                                            \n                                                                \n                                                            \n                                                            (182.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16552,7 +16522,7 @@
           "isNew": false
         },
         {
-          "sr": 60,
+          "sr": 61,
           "date": "25/02/2025\n                                                            \n                                                                \n                                                            \n                                                            (1.27 MB)",
           "year": 2025,
           "cat": "Circular",
@@ -16562,7 +16532,7 @@
           "isNew": false
         },
         {
-          "sr": 61,
+          "sr": 62,
           "date": "15/02/2025\n                                                            \n                                                                \n                                                            \n                                                            (794.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16572,7 +16542,7 @@
           "isNew": false
         },
         {
-          "sr": 62,
+          "sr": 63,
           "date": "02 Jul 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16582,7 +16552,7 @@
           "isNew": false
         },
         {
-          "sr": 63,
+          "sr": 64,
           "date": "13/01/2025\n                                                            \n                                                                \n                                                            \n                                                            (133.00 KB)",
           "year": 2025,
           "cat": "Circular",
@@ -16592,7 +16562,7 @@
           "isNew": false
         },
         {
-          "sr": 64,
+          "sr": 65,
           "date": "01 Feb 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16602,7 +16572,7 @@
           "isNew": false
         },
         {
-          "sr": 65,
+          "sr": 66,
           "date": "01 Jan 2025",
           "year": 2025,
           "cat": "Circular",
@@ -16612,7 +16582,7 @@
           "isNew": false
         },
         {
-          "sr": 66,
+          "sr": 67,
           "date": "27 Dec 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16622,7 +16592,7 @@
           "isNew": false
         },
         {
-          "sr": 67,
+          "sr": 68,
           "date": "20 Dec 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16632,7 +16602,7 @@
           "isNew": false
         },
         {
-          "sr": 68,
+          "sr": 69,
           "date": "20 Dec 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16642,7 +16612,7 @@
           "isNew": false
         },
         {
-          "sr": 69,
+          "sr": 70,
           "date": "10 Dec 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16652,7 +16622,7 @@
           "isNew": false
         },
         {
-          "sr": 70,
+          "sr": 71,
           "date": "26 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16662,7 +16632,7 @@
           "isNew": false
         },
         {
-          "sr": 71,
+          "sr": 72,
           "date": "14 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16672,7 +16642,7 @@
           "isNew": false
         },
         {
-          "sr": 72,
+          "sr": 73,
           "date": "14 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16682,7 +16652,7 @@
           "isNew": false
         },
         {
-          "sr": 73,
+          "sr": 74,
           "date": "14 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16692,7 +16662,7 @@
           "isNew": false
         },
         {
-          "sr": 74,
+          "sr": 75,
           "date": "13 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16702,7 +16672,7 @@
           "isNew": false
         },
         {
-          "sr": 75,
+          "sr": 76,
           "date": "06 Nov 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16712,7 +16682,7 @@
           "isNew": false
         },
         {
-          "sr": 76,
+          "sr": 77,
           "date": "25 Oct 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16722,7 +16692,7 @@
           "isNew": false
         },
         {
-          "sr": 77,
+          "sr": 78,
           "date": "25 Oct 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16732,7 +16702,7 @@
           "isNew": false
         },
         {
-          "sr": 78,
+          "sr": 79,
           "date": "18 Oct 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16742,7 +16712,7 @@
           "isNew": false
         },
         {
-          "sr": 79,
+          "sr": 80,
           "date": "08 Oct 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16752,7 +16722,7 @@
           "isNew": false
         },
         {
-          "sr": 80,
+          "sr": 81,
           "date": "07 Oct 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16762,7 +16732,7 @@
           "isNew": false
         },
         {
-          "sr": 81,
+          "sr": 82,
           "date": "30 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16772,7 +16742,7 @@
           "isNew": false
         },
         {
-          "sr": 82,
+          "sr": 83,
           "date": "25 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16782,7 +16752,7 @@
           "isNew": false
         },
         {
-          "sr": 83,
+          "sr": 84,
           "date": "23 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16792,7 +16762,7 @@
           "isNew": false
         },
         {
-          "sr": 84,
+          "sr": 85,
           "date": "19 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16802,7 +16772,7 @@
           "isNew": false
         },
         {
-          "sr": 85,
+          "sr": 86,
           "date": "16 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16812,7 +16782,7 @@
           "isNew": false
         },
         {
-          "sr": 86,
+          "sr": 87,
           "date": "05 Sept 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16822,7 +16792,7 @@
           "isNew": false
         },
         {
-          "sr": 87,
+          "sr": 88,
           "date": "31 Jul 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16832,7 +16802,7 @@
           "isNew": false
         },
         {
-          "sr": 88,
+          "sr": 89,
           "date": "19 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16842,7 +16812,7 @@
           "isNew": false
         },
         {
-          "sr": 89,
+          "sr": 90,
           "date": "19 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16852,7 +16822,7 @@
           "isNew": false
         },
         {
-          "sr": 90,
+          "sr": 91,
           "date": "18 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16862,7 +16832,7 @@
           "isNew": false
         },
         {
-          "sr": 91,
+          "sr": 92,
           "date": "05 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16872,7 +16842,7 @@
           "isNew": false
         },
         {
-          "sr": 92,
+          "sr": 93,
           "date": "05 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16882,7 +16852,7 @@
           "isNew": false
         },
         {
-          "sr": 93,
+          "sr": 94,
           "date": "03 Jun 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16892,7 +16862,7 @@
           "isNew": false
         },
         {
-          "sr": 94,
+          "sr": 95,
           "date": "29 May 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16902,7 +16872,7 @@
           "isNew": false
         },
         {
-          "sr": 95,
+          "sr": 96,
           "date": "28 May 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16912,7 +16882,7 @@
           "isNew": false
         },
         {
-          "sr": 96,
+          "sr": 97,
           "date": "21 May 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16922,7 +16892,7 @@
           "isNew": false
         },
         {
-          "sr": 97,
+          "sr": 98,
           "date": "21 May 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16932,7 +16902,7 @@
           "isNew": false
         },
         {
-          "sr": 98,
+          "sr": 99,
           "date": "10 May 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16942,7 +16912,7 @@
           "isNew": false
         },
         {
-          "sr": 99,
+          "sr": 100,
           "date": "29 Apr 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16952,7 +16922,7 @@
           "isNew": false
         },
         {
-          "sr": 100,
+          "sr": 101,
           "date": "05 Apr 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16962,7 +16932,7 @@
           "isNew": false
         },
         {
-          "sr": 101,
+          "sr": 102,
           "date": "28 Mar 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16972,7 +16942,7 @@
           "isNew": false
         },
         {
-          "sr": 102,
+          "sr": 103,
           "date": "27 Mar 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16982,7 +16952,7 @@
           "isNew": false
         },
         {
-          "sr": 103,
+          "sr": 104,
           "date": "14 Mar 2024",
           "year": 2024,
           "cat": "Circular",
@@ -16992,7 +16962,7 @@
           "isNew": false
         },
         {
-          "sr": 104,
+          "sr": 105,
           "date": "09 Feb 2024",
           "year": 2024,
           "cat": "Circular",
@@ -17002,7 +16972,7 @@
           "isNew": false
         },
         {
-          "sr": 105,
+          "sr": 106,
           "date": "07 Feb 2024",
           "year": 2024,
           "cat": "Circular",
@@ -17012,7 +16982,7 @@
           "isNew": false
         },
         {
-          "sr": 106,
+          "sr": 107,
           "date": "30 Jan 2024",
           "year": 2024,
           "cat": "Circular",
@@ -17022,7 +16992,7 @@
           "isNew": false
         },
         {
-          "sr": 107,
+          "sr": 108,
           "date": "30 Jan 2024",
           "year": 2024,
           "cat": "Circular",
@@ -17032,7 +17002,7 @@
           "isNew": false
         },
         {
-          "sr": 108,
+          "sr": 109,
           "date": "29 Jan 2024",
           "year": 2024,
           "cat": "Circular",
@@ -17042,7 +17012,7 @@
           "isNew": false
         },
         {
-          "sr": 109,
+          "sr": 110,
           "date": "29 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17052,7 +17022,7 @@
           "isNew": false
         },
         {
-          "sr": 110,
+          "sr": 111,
           "date": "28 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17062,7 +17032,7 @@
           "isNew": false
         },
         {
-          "sr": 111,
+          "sr": 112,
           "date": "20 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17072,7 +17042,7 @@
           "isNew": false
         },
         {
-          "sr": 112,
+          "sr": 113,
           "date": "08 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17082,7 +17052,7 @@
           "isNew": false
         },
         {
-          "sr": 113,
+          "sr": 114,
           "date": "07 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17092,7 +17062,7 @@
           "isNew": false
         },
         {
-          "sr": 114,
+          "sr": 115,
           "date": "07 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17102,7 +17072,7 @@
           "isNew": false
         },
         {
-          "sr": 115,
+          "sr": 116,
           "date": "01 Dec 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17112,7 +17082,7 @@
           "isNew": false
         },
         {
-          "sr": 116,
+          "sr": 117,
           "date": "30 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17122,7 +17092,7 @@
           "isNew": false
         },
         {
-          "sr": 117,
+          "sr": 118,
           "date": "20 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17132,7 +17102,7 @@
           "isNew": false
         },
         {
-          "sr": 118,
+          "sr": 119,
           "date": "17 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17142,7 +17112,7 @@
           "isNew": false
         },
         {
-          "sr": 119,
+          "sr": 120,
           "date": "09 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17152,7 +17122,7 @@
           "isNew": false
         },
         {
-          "sr": 120,
+          "sr": 121,
           "date": "09 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17162,7 +17132,7 @@
           "isNew": false
         },
         {
-          "sr": 121,
+          "sr": 122,
           "date": "01 Nov 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17172,7 +17142,7 @@
           "isNew": false
         },
         {
-          "sr": 122,
+          "sr": 123,
           "date": "20 Oct 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17182,7 +17152,7 @@
           "isNew": false
         },
         {
-          "sr": 123,
+          "sr": 124,
           "date": "17 Oct 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17192,7 +17162,7 @@
           "isNew": false
         },
         {
-          "sr": 124,
+          "sr": 125,
           "date": "09 Oct 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17202,7 +17172,7 @@
           "isNew": false
         },
         {
-          "sr": 125,
+          "sr": 126,
           "date": "04 Oct 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17212,7 +17182,7 @@
           "isNew": false
         },
         {
-          "sr": 126,
+          "sr": 127,
           "date": "04 Oct 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17222,7 +17192,7 @@
           "isNew": false
         },
         {
-          "sr": 127,
+          "sr": 128,
           "date": "29 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17232,7 +17202,7 @@
           "isNew": false
         },
         {
-          "sr": 128,
+          "sr": 129,
           "date": "29 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17242,7 +17212,7 @@
           "isNew": false
         },
         {
-          "sr": 129,
+          "sr": 130,
           "date": "29 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17252,7 +17222,7 @@
           "isNew": false
         },
         {
-          "sr": 130,
+          "sr": 131,
           "date": "27 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17262,7 +17232,7 @@
           "isNew": false
         },
         {
-          "sr": 131,
+          "sr": 132,
           "date": "21 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17272,7 +17242,7 @@
           "isNew": false
         },
         {
-          "sr": 132,
+          "sr": 133,
           "date": "05 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17282,7 +17252,7 @@
           "isNew": false
         },
         {
-          "sr": 133,
+          "sr": 134,
           "date": "01 Sept 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17292,7 +17262,7 @@
           "isNew": false
         },
         {
-          "sr": 134,
+          "sr": 135,
           "date": "31 Aug 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17302,7 +17272,7 @@
           "isNew": false
         },
         {
-          "sr": 135,
+          "sr": 136,
           "date": "07 Aug 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17312,7 +17282,7 @@
           "isNew": false
         },
         {
-          "sr": 136,
+          "sr": 137,
           "date": "04 Aug 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17322,7 +17292,7 @@
           "isNew": false
         },
         {
-          "sr": 137,
+          "sr": 138,
           "date": "01 Aug 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17332,7 +17302,7 @@
           "isNew": false
         },
         {
-          "sr": 138,
+          "sr": 139,
           "date": "31 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17342,7 +17312,7 @@
           "isNew": false
         },
         {
-          "sr": 139,
+          "sr": 140,
           "date": "21 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17352,7 +17322,7 @@
           "isNew": false
         },
         {
-          "sr": 140,
+          "sr": 141,
           "date": "14 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17362,7 +17332,7 @@
           "isNew": false
         },
         {
-          "sr": 141,
+          "sr": 142,
           "date": "14 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17372,7 +17342,7 @@
           "isNew": false
         },
         {
-          "sr": 142,
+          "sr": 143,
           "date": "14 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17382,7 +17352,7 @@
           "isNew": false
         },
         {
-          "sr": 143,
+          "sr": 144,
           "date": "12 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17392,7 +17362,7 @@
           "isNew": false
         },
         {
-          "sr": 144,
+          "sr": 145,
           "date": "10 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17402,7 +17372,7 @@
           "isNew": false
         },
         {
-          "sr": 145,
+          "sr": 146,
           "date": "07 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17412,7 +17382,7 @@
           "isNew": false
         },
         {
-          "sr": 146,
+          "sr": 147,
           "date": "07 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17422,7 +17392,7 @@
           "isNew": false
         },
         {
-          "sr": 147,
+          "sr": 148,
           "date": "06 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17432,7 +17402,7 @@
           "isNew": false
         },
         {
-          "sr": 148,
+          "sr": 149,
           "date": "06 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17442,7 +17412,7 @@
           "isNew": false
         },
         {
-          "sr": 149,
+          "sr": 150,
           "date": "05 Jul 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17452,7 +17422,7 @@
           "isNew": false
         },
         {
-          "sr": 150,
+          "sr": 151,
           "date": "30 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17462,7 +17432,7 @@
           "isNew": false
         },
         {
-          "sr": 151,
+          "sr": 152,
           "date": "28 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17472,7 +17442,7 @@
           "isNew": false
         },
         {
-          "sr": 152,
+          "sr": 153,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17482,7 +17452,7 @@
           "isNew": false
         },
         {
-          "sr": 153,
+          "sr": 154,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17492,7 +17462,7 @@
           "isNew": false
         },
         {
-          "sr": 154,
+          "sr": 155,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17502,7 +17472,7 @@
           "isNew": false
         },
         {
-          "sr": 155,
+          "sr": 156,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17512,7 +17482,7 @@
           "isNew": false
         },
         {
-          "sr": 156,
+          "sr": 157,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17522,7 +17492,7 @@
           "isNew": false
         },
         {
-          "sr": 157,
+          "sr": 158,
           "date": "27 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17532,7 +17502,7 @@
           "isNew": false
         },
         {
-          "sr": 158,
+          "sr": 159,
           "date": "22 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17542,7 +17512,7 @@
           "isNew": false
         },
         {
-          "sr": 159,
+          "sr": 160,
           "date": "21 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17552,7 +17522,7 @@
           "isNew": false
         },
         {
-          "sr": 160,
+          "sr": 161,
           "date": "21 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17562,7 +17532,7 @@
           "isNew": false
         },
         {
-          "sr": 161,
+          "sr": 162,
           "date": "14 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17572,7 +17542,7 @@
           "isNew": false
         },
         {
-          "sr": 162,
+          "sr": 163,
           "date": "14 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17582,7 +17552,7 @@
           "isNew": false
         },
         {
-          "sr": 163,
+          "sr": 164,
           "date": "08 Jun 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17592,7 +17562,7 @@
           "isNew": false
         },
         {
-          "sr": 164,
+          "sr": 165,
           "date": "26 May 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17602,7 +17572,7 @@
           "isNew": false
         },
         {
-          "sr": 165,
+          "sr": 166,
           "date": "23 May 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17612,7 +17582,7 @@
           "isNew": false
         },
         {
-          "sr": 166,
+          "sr": 167,
           "date": "23 May 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17622,7 +17592,7 @@
           "isNew": false
         },
         {
-          "sr": 167,
+          "sr": 168,
           "date": "15 May 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17632,7 +17602,7 @@
           "isNew": false
         },
         {
-          "sr": 168,
+          "sr": 169,
           "date": "28 Apr 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17642,7 +17612,7 @@
           "isNew": false
         },
         {
-          "sr": 169,
+          "sr": 170,
           "date": "10 Apr 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17652,7 +17622,7 @@
           "isNew": false
         },
         {
-          "sr": 170,
+          "sr": 171,
           "date": "10 Apr 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17662,7 +17632,7 @@
           "isNew": false
         },
         {
-          "sr": 171,
+          "sr": 172,
           "date": "10 Apr 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17672,7 +17642,7 @@
           "isNew": false
         },
         {
-          "sr": 172,
+          "sr": 173,
           "date": "05 Apr 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17682,7 +17652,7 @@
           "isNew": false
         },
         {
-          "sr": 173,
+          "sr": 174,
           "date": "31 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17692,7 +17662,7 @@
           "isNew": false
         },
         {
-          "sr": 174,
+          "sr": 175,
           "date": "31 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17702,7 +17672,7 @@
           "isNew": false
         },
         {
-          "sr": 175,
+          "sr": 176,
           "date": "31 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17712,7 +17682,7 @@
           "isNew": false
         },
         {
-          "sr": 176,
+          "sr": 177,
           "date": "29 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17722,7 +17692,7 @@
           "isNew": false
         },
         {
-          "sr": 177,
+          "sr": 178,
           "date": "29 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17732,7 +17702,7 @@
           "isNew": false
         },
         {
-          "sr": 178,
+          "sr": 179,
           "date": "22 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17742,7 +17712,7 @@
           "isNew": false
         },
         {
-          "sr": 179,
+          "sr": 180,
           "date": "21 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17752,7 +17722,7 @@
           "isNew": false
         },
         {
-          "sr": 180,
+          "sr": 181,
           "date": "16 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17762,7 +17732,7 @@
           "isNew": false
         },
         {
-          "sr": 181,
+          "sr": 182,
           "date": "15 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17772,7 +17742,7 @@
           "isNew": false
         },
         {
-          "sr": 182,
+          "sr": 183,
           "date": "09 Mar 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17782,7 +17752,7 @@
           "isNew": false
         },
         {
-          "sr": 183,
+          "sr": 184,
           "date": "24 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17792,7 +17762,7 @@
           "isNew": false
         },
         {
-          "sr": 184,
+          "sr": 185,
           "date": "17 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17802,7 +17772,7 @@
           "isNew": false
         },
         {
-          "sr": 185,
+          "sr": 186,
           "date": "16 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17812,7 +17782,7 @@
           "isNew": false
         },
         {
-          "sr": 186,
+          "sr": 187,
           "date": "07 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17822,7 +17792,7 @@
           "isNew": false
         },
         {
-          "sr": 187,
+          "sr": 188,
           "date": "06 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17832,7 +17802,7 @@
           "isNew": false
         },
         {
-          "sr": 188,
+          "sr": 189,
           "date": "02 Feb 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17842,7 +17812,7 @@
           "isNew": false
         },
         {
-          "sr": 189,
+          "sr": 190,
           "date": "31 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17852,7 +17822,7 @@
           "isNew": false
         },
         {
-          "sr": 190,
+          "sr": 191,
           "date": "27 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17862,7 +17832,7 @@
           "isNew": false
         },
         {
-          "sr": 191,
+          "sr": 192,
           "date": "25 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17872,7 +17842,7 @@
           "isNew": false
         },
         {
-          "sr": 192,
+          "sr": 193,
           "date": "25 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17882,7 +17852,7 @@
           "isNew": false
         },
         {
-          "sr": 193,
+          "sr": 194,
           "date": "13 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17892,7 +17862,7 @@
           "isNew": false
         },
         {
-          "sr": 194,
+          "sr": 195,
           "date": "13 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17902,7 +17872,7 @@
           "isNew": false
         },
         {
-          "sr": 195,
+          "sr": 196,
           "date": "11 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17912,7 +17882,7 @@
           "isNew": false
         },
         {
-          "sr": 196,
+          "sr": 197,
           "date": "11 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17922,7 +17892,7 @@
           "isNew": false
         },
         {
-          "sr": 197,
+          "sr": 198,
           "date": "10 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17932,7 +17902,7 @@
           "isNew": false
         },
         {
-          "sr": 198,
+          "sr": 199,
           "date": "06 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17942,7 +17912,7 @@
           "isNew": false
         },
         {
-          "sr": 199,
+          "sr": 200,
           "date": "06 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17952,7 +17922,7 @@
           "isNew": false
         },
         {
-          "sr": 200,
+          "sr": 201,
           "date": "05 Jan 2023",
           "year": 2023,
           "cat": "Circular",
@@ -17962,7 +17932,7 @@
           "isNew": false
         },
         {
-          "sr": 201,
+          "sr": 202,
           "date": "20 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -17972,7 +17942,7 @@
           "isNew": false
         },
         {
-          "sr": 202,
+          "sr": 203,
           "date": "19 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -17982,7 +17952,7 @@
           "isNew": false
         },
         {
-          "sr": 203,
+          "sr": 204,
           "date": "19 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -17992,7 +17962,7 @@
           "isNew": false
         },
         {
-          "sr": 204,
+          "sr": 205,
           "date": "15 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18002,7 +17972,7 @@
           "isNew": false
         },
         {
-          "sr": 205,
+          "sr": 206,
           "date": "14 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18012,7 +17982,7 @@
           "isNew": false
         },
         {
-          "sr": 206,
+          "sr": 207,
           "date": "13 Dec 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18022,7 +17992,7 @@
           "isNew": false
         },
         {
-          "sr": 207,
+          "sr": 208,
           "date": "22 Nov 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18032,7 +18002,7 @@
           "isNew": false
         },
         {
-          "sr": 208,
+          "sr": 209,
           "date": "09 Nov 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18042,7 +18012,7 @@
           "isNew": false
         },
         {
-          "sr": 209,
+          "sr": 210,
           "date": "09 Nov 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18052,7 +18022,7 @@
           "isNew": false
         },
         {
-          "sr": 210,
+          "sr": 211,
           "date": "04 Nov 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18062,7 +18032,7 @@
           "isNew": false
         },
         {
-          "sr": 211,
+          "sr": 212,
           "date": "28 Oct 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18072,7 +18042,7 @@
           "isNew": false
         },
         {
-          "sr": 212,
+          "sr": 213,
           "date": "10 Oct 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18082,7 +18052,7 @@
           "isNew": false
         },
         {
-          "sr": 213,
+          "sr": 214,
           "date": "30 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18092,7 +18062,7 @@
           "isNew": false
         },
         {
-          "sr": 214,
+          "sr": 215,
           "date": "30 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18102,7 +18072,7 @@
           "isNew": false
         },
         {
-          "sr": 215,
+          "sr": 216,
           "date": "30 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18112,7 +18082,7 @@
           "isNew": false
         },
         {
-          "sr": 216,
+          "sr": 217,
           "date": "28 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18122,7 +18092,7 @@
           "isNew": false
         },
         {
-          "sr": 217,
+          "sr": 218,
           "date": "22 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18132,7 +18102,7 @@
           "isNew": false
         },
         {
-          "sr": 218,
+          "sr": 219,
           "date": "07 Sept 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18142,7 +18112,7 @@
           "isNew": false
         },
         {
-          "sr": 219,
+          "sr": 220,
           "date": "30 Aug 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18152,7 +18122,7 @@
           "isNew": false
         },
         {
-          "sr": 220,
+          "sr": 221,
           "date": "30 Aug 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18162,7 +18132,7 @@
           "isNew": false
         },
         {
-          "sr": 221,
+          "sr": 222,
           "date": "23 Aug 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18172,7 +18142,7 @@
           "isNew": false
         },
         {
-          "sr": 222,
+          "sr": 223,
           "date": "05 Aug 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18182,7 +18152,7 @@
           "isNew": false
         },
         {
-          "sr": 223,
+          "sr": 224,
           "date": "02 Aug 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18192,7 +18162,7 @@
           "isNew": false
         },
         {
-          "sr": 224,
+          "sr": 225,
           "date": "29 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18202,7 +18172,7 @@
           "isNew": false
         },
         {
-          "sr": 225,
+          "sr": 226,
           "date": "20 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18212,7 +18182,7 @@
           "isNew": false
         },
         {
-          "sr": 226,
+          "sr": 227,
           "date": "15 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18222,7 +18192,7 @@
           "isNew": false
         },
         {
-          "sr": 227,
+          "sr": 228,
           "date": "11 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18232,7 +18202,7 @@
           "isNew": false
         },
         {
-          "sr": 228,
+          "sr": 229,
           "date": "08 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18242,7 +18212,7 @@
           "isNew": false
         },
         {
-          "sr": 229,
+          "sr": 230,
           "date": "07 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18252,7 +18222,7 @@
           "isNew": false
         },
         {
-          "sr": 230,
+          "sr": 231,
           "date": "04 Jul 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18262,7 +18232,7 @@
           "isNew": false
         },
         {
-          "sr": 231,
+          "sr": 232,
           "date": "30 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18272,7 +18242,7 @@
           "isNew": false
         },
         {
-          "sr": 232,
+          "sr": 233,
           "date": "30 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18282,7 +18252,7 @@
           "isNew": false
         },
         {
-          "sr": 233,
+          "sr": 234,
           "date": "28 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18292,7 +18262,7 @@
           "isNew": false
         },
         {
-          "sr": 234,
+          "sr": 235,
           "date": "22 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18302,7 +18272,7 @@
           "isNew": false
         },
         {
-          "sr": 235,
+          "sr": 236,
           "date": "07 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18312,7 +18282,7 @@
           "isNew": false
         },
         {
-          "sr": 236,
+          "sr": 237,
           "date": "07 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18322,7 +18292,7 @@
           "isNew": false
         },
         {
-          "sr": 237,
+          "sr": 238,
           "date": "07 Jun 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18332,7 +18302,7 @@
           "isNew": false
         },
         {
-          "sr": 238,
+          "sr": 239,
           "date": "31 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18342,7 +18312,7 @@
           "isNew": false
         },
         {
-          "sr": 239,
+          "sr": 240,
           "date": "25 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18352,7 +18322,7 @@
           "isNew": false
         },
         {
-          "sr": 240,
+          "sr": 241,
           "date": "20 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18362,7 +18332,7 @@
           "isNew": false
         },
         {
-          "sr": 241,
+          "sr": 242,
           "date": "19 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18372,7 +18342,7 @@
           "isNew": false
         },
         {
-          "sr": 242,
+          "sr": 243,
           "date": "16 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18382,7 +18352,7 @@
           "isNew": false
         },
         {
-          "sr": 243,
+          "sr": 244,
           "date": "02 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18392,7 +18362,7 @@
           "isNew": false
         },
         {
-          "sr": 244,
+          "sr": 245,
           "date": "02 May 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18402,7 +18372,7 @@
           "isNew": false
         },
         {
-          "sr": 245,
+          "sr": 246,
           "date": "25 Apr 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18412,7 +18382,7 @@
           "isNew": false
         },
         {
-          "sr": 246,
+          "sr": 247,
           "date": "11 Apr 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18422,7 +18392,7 @@
           "isNew": false
         },
         {
-          "sr": 247,
+          "sr": 248,
           "date": "08 Apr 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18432,7 +18402,7 @@
           "isNew": false
         },
         {
-          "sr": 248,
+          "sr": 249,
           "date": "08 Apr 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18442,7 +18412,7 @@
           "isNew": false
         },
         {
-          "sr": 249,
+          "sr": 250,
           "date": "08 Apr 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18452,7 +18422,7 @@
           "isNew": false
         },
         {
-          "sr": 250,
+          "sr": 251,
           "date": "31 Mar 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18462,7 +18432,7 @@
           "isNew": false
         },
         {
-          "sr": 251,
+          "sr": 252,
           "date": "31 Mar 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18472,7 +18442,7 @@
           "isNew": false
         },
         {
-          "sr": 252,
+          "sr": 253,
           "date": "07 Mar 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18482,7 +18452,7 @@
           "isNew": false
         },
         {
-          "sr": 253,
+          "sr": 254,
           "date": "25 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18492,7 +18462,7 @@
           "isNew": false
         },
         {
-          "sr": 254,
+          "sr": 255,
           "date": "25 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18502,7 +18472,7 @@
           "isNew": false
         },
         {
-          "sr": 255,
+          "sr": 256,
           "date": "17 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18512,7 +18482,7 @@
           "isNew": false
         },
         {
-          "sr": 256,
+          "sr": 257,
           "date": "15 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18522,7 +18492,7 @@
           "isNew": false
         },
         {
-          "sr": 257,
+          "sr": 258,
           "date": "15 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18532,7 +18502,7 @@
           "isNew": false
         },
         {
-          "sr": 258,
+          "sr": 259,
           "date": "15 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18542,7 +18512,7 @@
           "isNew": false
         },
         {
-          "sr": 259,
+          "sr": 260,
           "date": "01 Feb 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18552,7 +18522,7 @@
           "isNew": false
         },
         {
-          "sr": 260,
+          "sr": 261,
           "date": "27 Jan 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18562,7 +18532,7 @@
           "isNew": false
         },
         {
-          "sr": 261,
+          "sr": 262,
           "date": "06 Jan 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18572,7 +18542,7 @@
           "isNew": false
         },
         {
-          "sr": 262,
+          "sr": 263,
           "date": "05 Jan 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18582,7 +18552,7 @@
           "isNew": false
         },
         {
-          "sr": 263,
+          "sr": 264,
           "date": "03 Jan 2022",
           "year": 2022,
           "cat": "Circular",
@@ -18592,7 +18562,7 @@
           "isNew": false
         },
         {
-          "sr": 264,
+          "sr": 265,
           "date": "22 Dec 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18602,7 +18572,7 @@
           "isNew": false
         },
         {
-          "sr": 265,
+          "sr": 266,
           "date": "15 Dec 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18612,7 +18582,7 @@
           "isNew": false
         },
         {
-          "sr": 266,
+          "sr": 267,
           "date": "01 Dec 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18622,7 +18592,7 @@
           "isNew": false
         },
         {
-          "sr": 267,
+          "sr": 268,
           "date": "01 Dec 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18632,7 +18602,7 @@
           "isNew": false
         },
         {
-          "sr": 268,
+          "sr": 269,
           "date": "26 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18642,7 +18612,7 @@
           "isNew": false
         },
         {
-          "sr": 269,
+          "sr": 270,
           "date": "25 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18652,7 +18622,7 @@
           "isNew": false
         },
         {
-          "sr": 270,
+          "sr": 271,
           "date": "24 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18662,7 +18632,7 @@
           "isNew": false
         },
         {
-          "sr": 271,
+          "sr": 272,
           "date": "23 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18672,7 +18642,7 @@
           "isNew": false
         },
         {
-          "sr": 272,
+          "sr": 273,
           "date": "22 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18682,7 +18652,7 @@
           "isNew": false
         },
         {
-          "sr": 273,
+          "sr": 274,
           "date": "17 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18692,7 +18662,7 @@
           "isNew": false
         },
         {
-          "sr": 274,
+          "sr": 275,
           "date": "03 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18702,7 +18672,7 @@
           "isNew": false
         },
         {
-          "sr": 275,
+          "sr": 276,
           "date": "02 Nov 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18712,7 +18682,7 @@
           "isNew": false
         },
         {
-          "sr": 276,
+          "sr": 277,
           "date": "19 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18722,7 +18692,7 @@
           "isNew": false
         },
         {
-          "sr": 277,
+          "sr": 278,
           "date": "19 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18732,7 +18702,7 @@
           "isNew": false
         },
         {
-          "sr": 278,
+          "sr": 279,
           "date": "07 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18742,7 +18712,7 @@
           "isNew": false
         },
         {
-          "sr": 279,
+          "sr": 280,
           "date": "05 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18752,7 +18722,7 @@
           "isNew": false
         },
         {
-          "sr": 280,
+          "sr": 281,
           "date": "05 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18762,7 +18732,7 @@
           "isNew": false
         },
         {
-          "sr": 281,
+          "sr": 282,
           "date": "04 Oct 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18772,7 +18742,7 @@
           "isNew": false
         },
         {
-          "sr": 282,
+          "sr": 283,
           "date": "29 Sept 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18782,7 +18752,7 @@
           "isNew": false
         },
         {
-          "sr": 283,
+          "sr": 284,
           "date": "28 Sept 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18792,7 +18762,7 @@
           "isNew": false
         },
         {
-          "sr": 284,
+          "sr": 285,
           "date": "06 Sept 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18802,7 +18772,7 @@
           "isNew": false
         },
         {
-          "sr": 285,
+          "sr": 286,
           "date": "17 Aug 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18812,7 +18782,7 @@
           "isNew": false
         },
         {
-          "sr": 286,
+          "sr": 287,
           "date": "16 Aug 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18822,7 +18792,7 @@
           "isNew": false
         },
         {
-          "sr": 287,
+          "sr": 288,
           "date": "16 Aug 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18832,7 +18802,7 @@
           "isNew": false
         },
         {
-          "sr": 288,
+          "sr": 289,
           "date": "23 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18842,7 +18812,7 @@
           "isNew": false
         },
         {
-          "sr": 289,
+          "sr": 290,
           "date": "23 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18852,7 +18822,7 @@
           "isNew": false
         },
         {
-          "sr": 290,
+          "sr": 291,
           "date": "23 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18862,7 +18832,7 @@
           "isNew": false
         },
         {
-          "sr": 291,
+          "sr": 292,
           "date": "09 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18872,7 +18842,7 @@
           "isNew": false
         },
         {
-          "sr": 292,
+          "sr": 293,
           "date": "06 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18882,7 +18852,7 @@
           "isNew": false
         },
         {
-          "sr": 293,
+          "sr": 294,
           "date": "06 Jul 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18892,7 +18862,7 @@
           "isNew": false
         },
         {
-          "sr": 294,
+          "sr": 295,
           "date": "29 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18902,7 +18872,7 @@
           "isNew": false
         },
         {
-          "sr": 295,
+          "sr": 296,
           "date": "28 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18912,7 +18882,7 @@
           "isNew": false
         },
         {
-          "sr": 296,
+          "sr": 297,
           "date": "25 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18922,7 +18892,7 @@
           "isNew": false
         },
         {
-          "sr": 297,
+          "sr": 298,
           "date": "21 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18932,7 +18902,7 @@
           "isNew": false
         },
         {
-          "sr": 298,
+          "sr": 299,
           "date": "16 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18942,7 +18912,7 @@
           "isNew": false
         },
         {
-          "sr": 299,
+          "sr": 300,
           "date": "16 Jun 2021",
           "year": 2021,
           "cat": "Circular",
@@ -18950,19 +18920,9 @@
           "desc": "",
           "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_Circular_16062021.pdf",
           "isNew": false
-        },
-        {
-          "sr": 300,
-          "date": "11 Jun 2021",
-          "year": 2021,
-          "cat": "Circular",
-          "title": "Guidance note on communications by Listed Entities",
-          "desc": "",
-          "link": "https://nsearchives.nseindia.in//web/sites/default/files/inline-files/NSE_guidance_note_11062021.pdf",
-          "isNew": false
         }
       ],
-      "ts": 1797236820422,
+      "ts": 1797314249140,
       "ok": true,
       "newCount": 0
     },
@@ -19169,7 +19129,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236823676,
+      "ts": 1797314252529,
       "ok": true,
       "newCount": 0
     },
@@ -19376,7 +19336,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236827040,
+      "ts": 1797314255929,
       "ok": true,
       "newCount": 0
     },
@@ -19583,66 +19543,14 @@
           "isNew": false
         }
       ],
-      "ts": 1797236829982,
+      "ts": 1797314264656,
       "ok": true,
       "newCount": 0
     },
     "IEPFA_0": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "—",
-          "year": null,
-          "cat": "Rules",
-          "title": "Investor Education and Protection Fund Authority(Acounting, Audit, Transfer and Refund) Second Amendment Rules, 2019 | 803 KB",
-          "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
-          "isNew": false
-        },
-        {
-          "sr": 2,
-          "date": "—",
-          "year": null,
-          "cat": "Rules",
-          "title": "Investor Education and Protection Fund Authority(Accounting, Audit, Transfer And Refund) Amendment Rules,2019 | 750 KB",
-          "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
-          "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "—",
-          "year": null,
-          "cat": "Rules",
-          "title": "Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, holding of meetings and provision for offices and officers) Rules, 2016. | 139 KB",
-          "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
-          "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "—",
-          "year": null,
-          "cat": "Rules",
-          "title": "Investor Education and Protection Fund (Uploading of information regarding unpaid and unclaimed amounts lying with companies) Rules, 2012. | 174 KB",
-          "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "—",
-          "year": null,
-          "cat": "Rules",
-          "title": "Investor Education and Protection Fund (awareness and protection of investors) Rules, 2001. | 177 KB",
-          "desc": "",
-          "link": "https://www.iepf.gov.in/content/iepf/global/master/Home/Notifications/rules.html#",
-          "isNew": false
-        }
-      ],
-      "ts": 1797236841889,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1797314277594,
+      "ok": true
     },
     "IEPFA_1": {
       "rows": [
@@ -19697,7 +19605,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236847669,
+      "ts": 1797314282345,
       "ok": true,
       "newCount": 0
     },
@@ -19754,7 +19662,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236853450,
+      "ts": 1797314287080,
       "ok": true,
       "newCount": 0
     },
@@ -19781,7 +19689,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236863833,
+      "ts": 1797314298104,
       "ok": true,
       "newCount": 0
     },
@@ -19794,10 +19702,11 @@
           "cat": "Orders",
           "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf"
+          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "isNew": false
         }
       ],
-      "ts": 1797236882094,
+      "ts": 1797314322594,
       "ok": true,
       "newCount": 0
     },
@@ -19814,7 +19723,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236901723,
+      "ts": 1797314345707,
       "ok": true,
       "newCount": 0
     },
@@ -19831,7 +19740,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236918989,
+      "ts": 1797314369315,
       "ok": true,
       "newCount": 0
     },
@@ -19848,7 +19757,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236937063,
+      "ts": 1797314391974,
       "ok": true,
       "newCount": 0
     },
@@ -19915,7 +19824,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236940059,
+      "ts": 1797314395055,
       "ok": true,
       "newCount": 0
     },
@@ -20042,7 +19951,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236941548,
+      "ts": 1797314396596,
       "ok": true,
       "newCount": 0
     },
@@ -20159,7 +20068,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236943024,
+      "ts": 1797314398133,
       "ok": true,
       "newCount": 0
     },
@@ -20286,7 +20195,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797236944493,
+      "ts": 1797314399976,
       "ok": true,
       "newCount": 0
     },
