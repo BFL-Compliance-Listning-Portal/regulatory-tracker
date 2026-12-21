@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:09:01.051Z",
+  "generatedAt": "2026-12-21T01:48:54.761Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
@@ -40,7 +40,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804080915,
+      "ts": 1797817362347,
       "ok": true,
       "newCount": 0
     },
@@ -107,7 +107,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804082230,
+      "ts": 1797817364171,
       "ok": true,
       "newCount": 0
     },
@@ -121,7 +121,7 @@
           "title": "Fintechs keep tech teams on standby for year-end holidays amid cyber risks",
           "desc": "Fintech firms prioritise cybersecurity over new product launches as AI-driven attacks rise and RBI tightens oversight",
           "link": "https://www.business-standard.com/finance/news/fintechs-keep-tech-teams-on-standby-for-year-end-holidays-amid-cyber-risks-126122000846_1.html",
-          "isNew": true
+          "isNew": false
         },
         {
           "sr": 2,
@@ -354,13 +354,13 @@
           "isNew": false
         }
       ],
-      "ts": 1797804083619,
+      "ts": 1797817365629,
       "ok": true,
-      "newCount": 1
+      "newCount": 0
     },
     "NEWSLETTER_4": {
       "rows": [],
-      "ts": 1797804085083,
+      "ts": 1797817367174,
       "ok": true
     },
     "NEWSLETTER_5": {
@@ -371,14 +371,13 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797804106151,
+      "ts": 1797817388786,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1797789940588,
-      "ok": false,
-      "error": "HTTP 403"
+      "ts": 1797817390356,
+      "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [
@@ -410,17 +409,17 @@
           "title": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
           "desc": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
           "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
-          "isNew": true
+          "isNew": false
         },
         {
           "sr": 4,
-          "date": "20 Dec 2026",
+          "date": "21 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Foie gras, turkey and politics: France gears up for divisive Christmas",
-          "desc": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
-          "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
-          "isNew": false
+          "title": "Has Australia’s economic luck finally run out?",
+          "desc": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+          "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+          "isNew": true
         },
         {
           "sr": 5,
@@ -433,7 +432,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804127662,
+      "ts": 1797817392268,
       "ok": true,
       "newCount": 1
     },
@@ -3440,7 +3439,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804164478,
+      "ts": 1797817429644,
       "ok": true,
       "newCount": 0
     },
@@ -4478,7 +4477,7 @@
         },
         {
           "sr": 104,
-          "date": "09 Apr 2018",
+          "date": "10 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -4488,18 +4487,8 @@
         },
         {
           "sr": 105,
-          "date": "16 Dec 2016",
-          "year": 2016,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "15 Dec 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4507,9 +4496,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "14 Sept 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4518,18 +4517,8 @@
         },
         {
           "sr": 108,
-          "date": "26 May 2015",
-          "year": 2015,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "07 May 2015",
-          "year": 2015,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4537,9 +4526,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "01 Oct 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4548,8 +4547,8 @@
         },
         {
           "sr": 111,
-          "date": "20 May 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -4558,8 +4557,8 @@
         },
         {
           "sr": 112,
-          "date": "07 Apr 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4568,8 +4567,8 @@
         },
         {
           "sr": 113,
-          "date": "11 Sept 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4578,18 +4577,8 @@
         },
         {
           "sr": 114,
-          "date": "17 Apr 2013",
-          "year": 2013,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "15 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4597,9 +4586,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange - Cash Market",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "01 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4608,8 +4607,8 @@
         },
         {
           "sr": 117,
-          "date": "11 May 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4618,8 +4617,8 @@
         },
         {
           "sr": 118,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4628,8 +4627,8 @@
         },
         {
           "sr": 119,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -4638,8 +4637,8 @@
         },
         {
           "sr": 120,
-          "date": "02 Jan 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4648,18 +4647,8 @@
         },
         {
           "sr": 121,
-          "date": "07 Jan 2011",
-          "year": 2011,
-          "cat": "Master Circular",
-          "title": "Master Circular for Mutual Funds",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "AML/CFT- Master Circular",
           "desc": "",
@@ -4667,9 +4656,9 @@
           "isNew": false
         },
         {
-          "sr": 123,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 122,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4677,9 +4666,9 @@
           "isNew": false
         },
         {
-          "sr": 124,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 123,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master circular for Exchange Traded Derivatives",
           "desc": "",
@@ -4687,9 +4676,19 @@
           "isNew": false
         },
         {
+          "sr": 124,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Mutual Funds",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4787,7 +4786,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804184284,
+      "ts": 1797817449588,
       "ok": true,
       "newCount": 0
     },
@@ -5044,7 +5043,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804186582,
+      "ts": 1797817452929,
       "ok": true,
       "newCount": 0
     },
@@ -8051,7 +8050,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804222644,
+      "ts": 1797817489142,
       "ok": true,
       "newCount": 0
     },
@@ -9238,7 +9237,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804226850,
+      "ts": 1797817492478,
       "ok": true,
       "newCount": 0
     },
@@ -9265,7 +9264,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804228613,
+      "ts": 1797817494234,
       "ok": true,
       "newCount": 0
     },
@@ -12272,7 +12271,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804266743,
+      "ts": 1797817533342,
       "ok": true,
       "newCount": 0
     },
@@ -12619,7 +12618,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804268532,
+      "ts": 1797817535784,
       "ok": true,
       "newCount": 0
     },
@@ -15626,7 +15625,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804271621,
+      "ts": 1797817538136,
       "ok": true,
       "newCount": 0
     },
@@ -15643,7 +15642,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804273796,
+      "ts": 1797817540335,
       "ok": true,
       "newCount": 0
     },
@@ -15850,7 +15849,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804276205,
+      "ts": 1797817542638,
       "ok": true,
       "newCount": 0
     },
@@ -16107,7 +16106,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804290901,
+      "ts": 1797817552259,
       "ok": true,
       "newCount": 0
     },
@@ -19114,7 +19113,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804293286,
+      "ts": 1797817554468,
       "ok": true,
       "newCount": 0
     },
@@ -19301,10 +19300,9 @@
           "link": "https://irdai.gov.in/documents/37343/370706/%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B8%E0%A4%B2%E0%A4%BE%E0%A4%B9%E0%A4%95%E0%A4%BE%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF+%E0%A4%95%E0%A4%BE+%E0%A4%AA%E0%A5%81%E0%A4%A8%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A4%A0%E0%A4%A8+_+RECONSTITUTION+OF+INSURANCE+ADVISORY+COMMITTEE%2C+Feb2021.pdf/df92a42d-c369-21ad-032f-77277a727dc6?version=1.2&t=1688464844931&download=true"
         }
       ],
-      "ts": 1797790110867,
-      "ok": false,
-      "newCount": 0,
-      "error": "This operation was aborted"
+      "ts": 1797817557517,
+      "ok": true,
+      "newCount": 0
     },
     "IRDAI_1": {
       "rows": [
@@ -19509,7 +19507,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804388589,
+      "ts": 1797817560755,
       "ok": true,
       "newCount": 0
     },
@@ -19716,7 +19714,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804391427,
+      "ts": 1797817563685,
       "ok": true,
       "newCount": 0
     },
@@ -19773,7 +19771,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804404454,
+      "ts": 1797817580231,
       "ok": true,
       "newCount": 0
     },
@@ -19830,7 +19828,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804409327,
+      "ts": 1797817585056,
       "ok": true,
       "newCount": 0
     },
@@ -19887,7 +19885,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804414178,
+      "ts": 1797817590154,
       "ok": true,
       "newCount": 0
     },
@@ -19914,7 +19912,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804425970,
+      "ts": 1797817603964,
       "ok": true,
       "newCount": 0
     },
@@ -19931,7 +19929,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804445746,
+      "ts": 1797817648715,
       "ok": true,
       "newCount": 0
     },
@@ -19948,7 +19946,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804467064,
+      "ts": 1797817668966,
       "ok": true,
       "newCount": 0
     },
@@ -19965,7 +19963,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804489172,
+      "ts": 1797817689797,
       "ok": true,
       "newCount": 0
     },
@@ -19973,16 +19971,56 @@
       "rows": [
         {
           "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
+          "date": "18 Nov 2025",
+          "year": 2025,
           "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
+          "title": "Adjudication order for violation of section 29 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Limited. |\n                                    \n                                        26 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 2,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Ltd |\n                                    \n                                        27 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 3,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Zerodh asset management Pvt Ltd |\n                                    \n                                        44 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 4,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.KAPIL PROPERTY DEVELOPERS LIMITED |\n                                    \n                                        32 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 5,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        33 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
         }
       ],
-      "ts": 1797804507550,
+      "ts": 1797817701054,
       "ok": true,
       "newCount": 0
     },
@@ -20049,7 +20087,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804510547,
+      "ts": 1797817704339,
       "ok": true,
       "newCount": 0
     },
@@ -20176,7 +20214,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804512051,
+      "ts": 1797817705829,
       "ok": true,
       "newCount": 0
     },
@@ -20293,7 +20331,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804513547,
+      "ts": 1797817707326,
       "ok": true,
       "newCount": 0
     },
@@ -20420,7 +20458,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804515040,
+      "ts": 1797817708808,
       "ok": true,
       "newCount": 0
     },
@@ -20627,7 +20665,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804521200,
+      "ts": 1797817715402,
       "ok": true,
       "newCount": 0
     },
@@ -20834,7 +20872,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804527833,
+      "ts": 1797817721384,
       "ok": true,
       "newCount": 0
     },
@@ -23841,7 +23879,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797804530190,
+      "ts": 1797817723564,
       "ok": true,
       "newCount": 0
     }
