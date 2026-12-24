@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:09:50.160Z",
+  "generatedAt": "2026-12-24T09:45:47.879Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
@@ -14,13 +14,24 @@
         }
       ],
       "ts": 1798077814346,
-      "ok": true,
-      "newCount": 0
+      "ok": false,
+      "newCount": 0,
+      "error": "HTTP 403"
     },
     "NEWSLETTER_1": {
       "rows": [
         {
           "sr": 1,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "ICICI Bank Gets Rs 17.16 Crore GST Demand From West Bengal AuthoritiesDec 23, 2026, 16:31 IST",
+          "desc": "",
+          "link": "https://www.timesnownews.com/business-economy/companies/icici-bank-gets-rs-17-16-crore-gst-demand-from-west-bengal-authorities-article-156716596",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "23 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -30,7 +41,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "23 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -40,7 +51,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -48,21 +59,11 @@
           "desc": "",
           "link": "https://www.timesnownews.com/business-economy/economy/no-proposal-regarding-disinvestment-or-merger-of-public-sector-banks-mos-finance-article-156712451",
           "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Gold Loan Stocks Fall Up To 4.5% After FM's Remarks On Jewellery AuctionsDec 22, 2026, 14:15 IST",
-          "desc": "",
-          "link": "https://www.timesnownews.com/business-economy/markets/gold-loan-stocks-fall-up-to-4-5-after-fms-remarks-on-jewellery-auctions-article-156711267",
-          "isNew": false
         }
       ],
-      "ts": 1798077822703,
+      "ts": 1798105093120,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_2": {
       "rows": [
@@ -107,7 +108,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077824627,
+      "ts": 1798105094574,
       "ok": true,
       "newCount": 0
     },
@@ -118,179 +119,139 @@
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Value investing still works, but stock selection is key: Fund managers",
-          "desc": "Mutual fund leaders say investors must look beyond market narratives and assess businesses on their fundamentals and valuations",
-          "link": "https://www.business-standard.com/finance/news/value-investing-still-works-but-stock-selection-is-key-fund-managers-126121800903_1.html",
+          "title": "FM tables Bill to raise FDI in PSU banks; referred to Standing Committee",
+          "desc": "The government on Thursday introduced a bill to raise the FDI limit in state-owned banks to 49 per cent with a voting rights cap in the Lok Sabha, and it was later referred to the Parliament Standing ",
+          "link": "https://www.business-standard.com/finance/news/fm-tables-bill-to-raise-fdi-in-psu-banks-referred-to-standing-committee-126122400416_1.html",
           "isNew": true
         },
         {
           "sr": 2,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "ITC targets a bigger plate for Fresh Food with multichannel expansion",
-          "desc": "ITC plans to expand its Fresh Food business beyond cloud kitchens into physical outlets, institutional sales and event-led opportunities over the next two years.",
-          "link": "https://www.business-standard.com/companies/news/itc-targets-a-bigger-plate-for-fresh-food-with-multichannel-expansion-126122301525_1.html",
-          "isNew": false
+          "title": "Shalimar Paints, Hubtown, Ratnaveer, AGI Infra tank up to 42% in 3 days",
+          "desc": "Shalimar Paints clarified that posts on social media platforms alleging a search or raid by the ED or other authorities at the company's and/or its group companies are false and baseless.",
+          "link": "https://www.business-standard.com/markets/news/shalimar-paints-hubtown-ratnaveer-agi-infra-tank-up-to-42-in-3-days-126122400375_1.html",
+          "isNew": true
         },
         {
           "sr": 3,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Big opportunity in engine maintenance, repair work in India: GE Aerospace",
-          "desc": "The next opportunity is to establish India as a leading global aerospace hub, and we are committed to supporting that journey, says Vikram Rai, CEO, South Asia, GE Aerospace",
-          "link": "https://www.business-standard.com/companies/people/big-opportunity-in-engine-maintenance-repair-work-in-india-ge-aerospace-126122301258_1.html",
-          "isNew": false
+          "title": "The quantum internet is coming - here's what it will do and why we need it",
+          "desc": "A future quantum internet may therefore develop gradually, through the adaptation of existing infrastructure, one connection at a time.",
+          "link": "https://www.business-standard.com/technology/tech-news/the-quantum-internet-is-coming-here-s-what-it-will-do-and-why-we-need-it-126122400392_1.html",
+          "isNew": true
         },
         {
           "sr": 4,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "India needs enforceable cybersecurity law for critical infrastructure",
-          "desc": "India needs a binding cybersecurity law with clear accountability, mandatory incident reporting and stronger penalties to protect critical digital infrastructure from growing threats.",
-          "link": "https://www.business-standard.com/opinion/columns/india-needs-enforceable-cybersecurity-law-for-critical-infrastructure-126122301454_1.html",
-          "isNew": false
+          "title": "Govt weighs easing pilot, fleet rules for new airlines as Adani eyes entry",
+          "desc": "Proposed changes include shorter pilot notice periods, exemptions from regional route obligations, and relaxed fleet requirements for international ops, as IndiGo and Air India dominate the market",
+          "link": "https://www.business-standard.com/industry/aviation/govt-weighs-easing-pilot-fleet-rules-for-new-airlines-as-adani-eyes-entry-126122400282_1.html",
+          "isNew": true
         },
         {
           "sr": 5,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Bank bonds could squeeze NBFC funding unless investors price risk fairly",
-          "desc": "RBI's proposed general-purpose bank bonds could crowd out NBFC funding, raise borrowing costs and encourage riskier lending unless investors price in the risks.",
-          "link": "https://www.business-standard.com/opinion/columns/bank-bonds-could-squeeze-nbfc-funding-unless-investors-price-risk-fairly-126122301446_1.html",
-          "isNew": false
+          "title": "Indian banks seek to enhance cyber insurance coverage as AI risks mount",
+          "desc": "SBI, Bank of Baroda, ICICI Bank and Axis Bank are in talks with insurers and advisers to strengthen protection against financial losses, data breaches and system disruptions",
+          "link": "https://www.business-standard.com/industry/banking/indian-banks-seek-to-enhance-cyber-insurance-coverage-as-ai-risks-mount-126122400320_1.html",
+          "isNew": true
         },
         {
           "sr": 6,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "NITI Aayog looks to widen research translation beyond top institutes",
-          "desc": "The report found that IIT Bombay and IIT Kanpur together earn about 63 per cent of the licensing income of all higher education institutions",
-          "link": "https://www.business-standard.com/economy/news/niti-aayog-proposes-scientific-entrepreneurship-policy-to-boost-research-126122301281_1.html",
-          "isNew": false
+          "title": "No steering wheel, no driver: Tesla delivers first private Cybercab",
+          "desc": "Tesla has delivered its first Cybercab to a private buyer, taking its driverless car plans a step forward. But owners face restrictions on where and how they can use the vehicle",
+          "link": "https://www.business-standard.com/world-news/tesla-delivers-first-cybercab-to-private-customer-restrictions-elon-musk-126122400315_1.html",
+          "isNew": true
         },
         {
           "sr": 7,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Volume gains, project execution key for JSW Infra to meet FY30 targets",
-          "desc": "JSW Infrastructure's port capacity expansion and logistics investments offer growth visibility, but disciplined capital expenditure and customer diversification remain key",
-          "link": "https://www.business-standard.com/markets/news/volume-gains-project-execution-key-for-jsw-infra-to-meet-fy30-targets-126122301270_1.html",
-          "isNew": false
+          "title": "Puravankara launches ₹800 crore Bengaluru project, homes from ₹2.99 crore",
+          "desc": "Purva Hallmark will feature 256 three-bedroom apartments across two 39-storey towers on Kanakapura Road, with prices starting at ₹2.99 crore and completion planned for December 2031",
+          "link": "https://www.business-standard.com/finance/personal-finance/puravankara-launches-rs-800-cr-bengaluru-project-homes-start-at-rs-2-99-cr-126122400214_1.html",
+          "isNew": true
         },
         {
           "sr": 8,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "How Mintoak turned a shopkeeper's notebook into a global fintech business",
-          "desc": "Mintoak co-founder and CEO Raman Khanduja discusses why the fintech chose to build merchant apps for banks, its journey to profitability, overseas expansion and the possibility of an IPO",
-          "link": "https://www.business-standard.com/companies/start-ups/mintoak-raman-khanduja-fintech-bank-merchant-payments-apps-global-expansion-ipo-126122301242_1.html",
-          "isNew": false
+          "title": "Bangladesh suspends Indian cargo trains till Dec 31 over security fears",
+          "desc": "Bangladesh has suspended all freight train traffic from India through a key southwestern border crossing until December 31, citing heightened security alerts.\nThe move comes amid political unrest over",
+          "link": "https://www.business-standard.com/external-affairs-defence-security/news/bangladesh-suspends-indian-cargo-trains-till-dec-31-over-security-fears-126122400146_1.html",
+          "isNew": true
         },
         {
           "sr": 9,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Hospital chains look beyond metros, smaller cities may get 40% of new beds",
-          "desc": "Nearly 40% of the 30,000 beds listed hospital chains plan to add by FY30 could come up in non-metro markets, as rising healthcare demand drives expansion beyond major cities.",
-          "link": "https://www.business-standard.com/industry/news/hospital-chains-look-beyond-metros-smaller-cities-may-get-40-of-new-beds-126122301223_1.html",
-          "isNew": false
+          "title": "Russian sabotage suspected behind deadly blasts at Serbian explosives plant",
+          "desc": "US and allied intelligence agencies suspect that massive, deadly blasts at a Serbian explosives plant this month were the result of Russian sabotage, according to a Western government official and a s",
+          "link": "https://www.business-standard.com/world-news/russian-sabotage-suspected-behind-deadly-blasts-at-serbian-explosives-plant-126122400068_1.html",
+          "isNew": true
         },
         {
           "sr": 10,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Spate of cyber incidents puts spotlight on PSU banks' digital readiness",
-          "desc": "Legacy technology infrastructure, rigid recruitment practices, talent shortages and lengthy procurement processes compound cybersecurity challenges for public sector banks",
-          "link": "https://www.business-standard.com/industry/banking/spate-of-cyber-incidents-puts-spotlight-on-psu-banks-digital-readiness-126122301160_1.html",
-          "isNew": false
+          "title": "UK immigration crackdown: Over 100 scientists warn of talent exodus",
+          "desc": "More than 100 academics have urged Home Secretary Shabana Mahmood to reconsider proposed settlement rules, warning they could weaken Britain's ability to attract scientific talent",
+          "link": "https://www.business-standard.com/immigration/uk-immigration-crackdown-over-100-scientists-warn-of-talent-exodus-126122300439_1.html",
+          "isNew": true
         },
         {
           "sr": 11,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Liquidity deficit: RBI rejects bids for 182-day, 364-day Treasury bills",
-          "desc": "The RBI accepted bids worth only ₹3,625 crore against scheduled borrowing of ₹23,000 crore as investors sought higher yields amid a liquidity deficit of over ₹3.5 trillion",
-          "link": "https://www.business-standard.com/finance/news/rbi-rejects-bids-for-two-t-bills-as-liquidity-crunch-pushes-yields-higher-126122301119_1.html",
-          "isNew": false
+          "title": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
+          "desc": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
+          "link": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html",
+          "isNew": true
         },
         {
           "sr": 12,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Indian Bank restores internet banking services after a prolonged outage",
-          "desc": "Indian Bank attributed the disruption to a precautionary security maintenance exercise aimed at strengthening its digital banking infrastructure amid rising cyber fraud",
-          "link": "https://www.business-standard.com/industry/banking/indian-bank-restores-internet-banking-services-after-a-prolonged-outage-126122301014_1.html",
-          "isNew": false
+          "title": "Biggest problem isn't China, it's the Fed, says Trump over rate hikes",
+          "desc": "The US President criticised the Federal Reserve's monetary policy, arguing that lower interest rates would help reduce the country's debt burden and borrowing costs",
+          "link": "https://www.business-standard.com/world-news/biggest-problem-isn-t-china-it-s-the-fed-says-trump-over-rate-hikes-126122400074_1.html",
+          "isNew": true
         },
         {
           "sr": 13,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "Short selling should be easier and fully transparent: Sebi chief Pandey",
-          "desc": "Sebi is reviewing its securities lending and short-selling frameworks to deepen the cash market and improve price discovery, while also working on corporate bond market reforms",
-          "link": "https://www.business-standard.com/markets/news/short-selling-should-be-easier-and-fully-transparent-sebi-chief-pandey-126122300970_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 14,
-          "date": "23 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Indian Bank, Canara Bank raise ₹9,000 crore through infra, Tier-II bonds",
-          "desc": "Indian Bank raised ₹5,000 crore through infrastructure bonds at 7.98 per cent, while Canara Bank mobilised ₹4,000 crore through Tier-II bonds at a coupon of 8.18 per cent",
-          "link": "https://www.business-standard.com/finance/news/indian-bank-canara-bank-raise-9-000-crore-through-infra-tier-ii-bonds-126122300820_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "23 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Traffic restrictions in central Delhi over law and order arrangements",
-          "desc": "Traffic restrictions were imposed on several key roads in central Delhi on Wednesday in view of law and order arrangements, with commuters advised to take alternative routes to avoid congestion in the",
-          "link": "https://www.business-standard.com/india-news/traffic-restrictions-in-central-delhi-over-law-and-order-arrangements-126122300688_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 16,
-          "date": "23 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Just 28% women farmers receive DBT in their own bank accounts: Study",
-          "desc": "A FEED survey of 2,570 women farmers across 11 states highlights gaps in access to farm subsidies, land ownership, crop insurance and registration in the government's AgriStack registry",
-          "link": "https://www.business-standard.com/economy/news/women-farmers-bank-accounts-farm-subsidies-dbt-agristack-feed-report-2026-126122300720_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 17,
-          "date": "23 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Beyond the bottle: Why global liquor giants are doubling down on India",
-          "desc": "From Pernod Ricard's proposed IPO to investments in local distilleries, global liquor makers are betting on India's expanding consumer base and growing demand for higher-priced spirits",
-          "link": "https://www.business-standard.com/industry/news/why-global-liquor-giants-are-doubling-down-on-india-126122300692_1.html",
+          "title": "Value investing still works, but stock selection is key: Fund managers",
+          "desc": "Mutual fund leaders say investors must look beyond market narratives and assess businesses on their fundamentals and valuations",
+          "link": "https://www.business-standard.com/finance/news/value-investing-still-works-but-stock-selection-is-key-fund-managers-126121800903_1.html",
           "isNew": false
         }
       ],
-      "ts": 1798077825996,
+      "ts": 1798105095988,
       "ok": true,
-      "newCount": 1
+      "newCount": 12
     },
     "NEWSLETTER_4": {
       "rows": [],
-      "ts": 1798077827424,
+      "ts": 1798105097387,
       "ok": true
     },
     "NEWSLETTER_5": {
@@ -301,30 +262,30 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1798077848335,
+      "ts": 1798105118350,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1798077849886,
+      "ts": 1798105119649,
       "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [
         {
           "sr": 1,
-          "date": "23 Dec 2026",
+          "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-          "desc": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-          "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-          "isNew": false
+          "title": "US eyes $45bn windfall from EU ban on Russian LNG",
+          "desc": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+          "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+          "isNew": true
         }
       ],
-      "ts": 1798077851746,
+      "ts": 1798105122134,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "SEBI_0": {
       "rows": [
@@ -3329,7 +3290,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077890496,
+      "ts": 1798105164903,
       "ok": true,
       "newCount": 0
     },
@@ -4367,7 +4328,7 @@
         },
         {
           "sr": 104,
-          "date": "10 Apr 2018",
+          "date": "09 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -4377,18 +4338,8 @@
         },
         {
           "sr": 105,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "—",
-          "year": null,
+          "date": "16 Dec 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -4396,9 +4347,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "15 Dec 2016",
+          "year": 2016,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "—",
-          "year": null,
+          "date": "14 Sept 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4407,18 +4368,8 @@
         },
         {
           "sr": 108,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "—",
-          "year": null,
+          "date": "26 May 2015",
+          "year": 2015,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -4426,9 +4377,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "07 May 2015",
+          "year": 2015,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "—",
-          "year": null,
+          "date": "01 Oct 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4437,8 +4398,8 @@
         },
         {
           "sr": 111,
-          "date": "—",
-          "year": null,
+          "date": "20 May 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -4447,8 +4408,8 @@
         },
         {
           "sr": 112,
-          "date": "—",
-          "year": null,
+          "date": "07 Apr 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4457,8 +4418,8 @@
         },
         {
           "sr": 113,
-          "date": "—",
-          "year": null,
+          "date": "11 Sept 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4467,18 +4428,8 @@
         },
         {
           "sr": 114,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "—",
-          "year": null,
+          "date": "17 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4486,9 +4437,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "15 Apr 2013",
+          "year": 2013,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "—",
-          "year": null,
+          "date": "01 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4497,8 +4458,8 @@
         },
         {
           "sr": 117,
-          "date": "—",
-          "year": null,
+          "date": "11 May 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4507,8 +4468,8 @@
         },
         {
           "sr": 118,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -4517,8 +4478,8 @@
         },
         {
           "sr": 119,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -4527,8 +4488,8 @@
         },
         {
           "sr": 120,
-          "date": "—",
-          "year": null,
+          "date": "02 Jan 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -4537,38 +4498,8 @@
         },
         {
           "sr": 121,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "AML/CFT- Master Circular",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
-          "isNew": false
-        },
-        {
-          "sr": 123,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master circular for Exchange Traded Derivatives",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
-          "isNew": false
-        },
-        {
-          "sr": 124,
-          "date": "—",
-          "year": null,
+          "date": "07 Jan 2011",
+          "year": 2011,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -4576,9 +4507,39 @@
           "isNew": false
         },
         {
+          "sr": 122,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "AML/CFT- Master Circular",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
+          "isNew": false
+        },
+        {
+          "sr": 123,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
+          "isNew": false
+        },
+        {
+          "sr": 124,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master circular for Exchange Traded Derivatives",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -4587,8 +4548,8 @@
         },
         {
           "sr": 126,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -4597,8 +4558,8 @@
         },
         {
           "sr": 127,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -4607,38 +4568,38 @@
         },
         {
           "sr": 128,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "17 Mar 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -4647,36 +4608,36 @@
         },
         {
           "sr": 132,
-          "date": "12 Feb 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "01 Jan 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "19 Dec 2008",
-          "year": 2008,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         }
       ],
-      "ts": 1798077911157,
+      "ts": 1798105190593,
       "ok": true,
       "newCount": 0
     },
@@ -4933,7 +4894,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077914762,
+      "ts": 1798105194240,
       "ok": true,
       "newCount": 0
     },
@@ -5094,9 +5055,9 @@
           "date": "27 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
-          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers",
+          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments",
           "desc": "",
-          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
+          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/consultation-paper-on-exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
           "isNew": false
         },
         {
@@ -7940,7 +7901,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077952197,
+      "ts": 1798105232397,
       "ok": true,
       "newCount": 0
     },
@@ -9137,7 +9098,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077956018,
+      "ts": 1798105237588,
       "ok": true,
       "newCount": 0
     },
@@ -9164,7 +9125,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077957809,
+      "ts": 1798105239391,
       "ok": true,
       "newCount": 0
     },
@@ -12171,7 +12132,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798077998042,
+      "ts": 1798105296434,
       "ok": true,
       "newCount": 0
     },
@@ -12498,7 +12459,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078000170,
+      "ts": 1798105313179,
       "ok": true,
       "newCount": 0
     },
@@ -15505,7 +15466,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078003647,
+      "ts": 1798105333732,
       "ok": true,
       "newCount": 0
     },
@@ -15522,7 +15483,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078005613,
+      "ts": 1798105351627,
       "ok": true,
       "newCount": 0
     },
@@ -15729,7 +15690,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078008225,
+      "ts": 1798105369520,
       "ok": true,
       "newCount": 0
     },
@@ -15986,7 +15947,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078018590,
+      "ts": 1798105380395,
       "ok": true,
       "newCount": 0
     },
@@ -18993,7 +18954,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078020786,
+      "ts": 1798105382778,
       "ok": true,
       "newCount": 0
     },
@@ -19200,7 +19161,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078024048,
+      "ts": 1798105385828,
       "ok": true,
       "newCount": 0
     },
@@ -19407,7 +19368,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078027281,
+      "ts": 1798105387581,
       "ok": true,
       "newCount": 0
     },
@@ -19614,7 +19575,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078030591,
+      "ts": 1798105390867,
       "ok": true,
       "newCount": 0
     },
@@ -19671,7 +19632,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078040803,
+      "ts": 1798105402283,
       "ok": true,
       "newCount": 0
     },
@@ -19728,7 +19689,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078045622,
+      "ts": 1798105407155,
       "ok": true,
       "newCount": 0
     },
@@ -19785,7 +19746,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078050321,
+      "ts": 1798105411933,
       "ok": true,
       "newCount": 0
     },
@@ -19812,65 +19773,29 @@
           "isNew": false
         }
       ],
-      "ts": 1798078062943,
+      "ts": 1798105422662,
       "ok": true,
       "newCount": 0
     },
     "MCA_1": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
-          "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
-          "isNew": false
-        }
-      ],
-      "ts": 1798078086261,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798105444644,
+      "ok": true
     },
     "MCA_2": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
-          "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
-          "isNew": false
-        }
-      ],
-      "ts": 1798078106309,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798105466122,
+      "ok": true
     },
     "MCA_3": {
       "rows": [],
-      "ts": 1798078131124,
+      "ts": 1798105488448,
       "ok": true
     },
     "MCA_4": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
-          "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
-          "isNew": false
-        }
-      ],
-      "ts": 1798078153244,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798105514153,
+      "ok": true
     },
     "NFRA_0": {
       "rows": [
@@ -19935,7 +19860,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078156608,
+      "ts": 1798105516993,
       "ok": true,
       "newCount": 0
     },
@@ -20062,7 +19987,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078158156,
+      "ts": 1798105518486,
       "ok": true,
       "newCount": 0
     },
@@ -20179,7 +20104,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078159693,
+      "ts": 1798105519979,
       "ok": true,
       "newCount": 0
     },
@@ -20306,7 +20231,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078161226,
+      "ts": 1798105521491,
       "ok": true,
       "newCount": 0
     },
@@ -20513,7 +20438,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078169821,
+      "ts": 1798105528466,
       "ok": true,
       "newCount": 0
     },
@@ -20720,7 +20645,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078175980,
+      "ts": 1798105533958,
       "ok": true,
       "newCount": 0
     },
@@ -23727,7 +23652,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798078178777,
+      "ts": 1798105536267,
       "ok": true,
       "newCount": 0
     }
