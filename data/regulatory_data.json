@@ -1,10 +1,19 @@
 {
-  "generatedAt": "2026-12-26T23:20:05.380Z",
+  "generatedAt": "2026-12-27T03:30:15.251Z",
   "data": {
     "NEWSLETTER_0": {
       "rows": [
         {
           "sr": 1,
+          "date": "26 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "India, Poland eye doubling trade by 2030:  Polish Envoy Piotr Antoni Switalski",
+          "desc": "",
+          "link": "https://indianexpress.com/article/business/india-poland-eye-doubling-trade-by-2030-polish-envoy-piotr-antoni-switalski-11022242/"
+        },
+        {
+          "sr": 2,
           "date": "24 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -13,7 +22,7 @@
           "link": "https://indianexpress.com/article/business/bank-of-india-online-banking-services-suspended-11020093/"
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -22,10 +31,9 @@
           "link": "https://indianexpress.com/article/business/sebi-scraps-additional-disclosure-framework-for-foreign-portfolio-investors-to-ease-market-access-11016827/"
         }
       ],
-      "ts": 1798271871051,
-      "ok": false,
-      "newCount": 0,
-      "error": "HTTP 403"
+      "ts": 1798341851294,
+      "ok": true,
+      "newCount": 0
     },
     "NEWSLETTER_1": {
       "rows": [
@@ -100,7 +108,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326844423,
+      "ts": 1798341859563,
       "ok": true,
       "newCount": 0
     },
@@ -135,29 +143,9 @@
           "desc": "",
           "link": "https://economictimes.indiatimes.com/news/economy/finance/bharat-connect-expands-forex-services-to-six-currencies-adding-euro-pound-dirham-canadian-dollar-and-swiss-franc/articleshow/136952786.cms",
           "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "21 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentially across tranches, as project costs outpace revenue over five years. BMC budgeted 809.5 billion rupees for fiscal 2026-27, allocating about 60% to capital expenditure and expecting infrastructure spending to rise.",
-          "desc": "",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "21 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "India will host a global meeting of over 180 financial intelligence units in New Delhi in February 2027. The Egmont Group meetings will take place at Yashobhoomi, Dwarka, from February 8 to 11. Participants will discuss emerging issues and methods to combat money laundering and terrorist financing worldwide. India's Financial Intelligence Unit under the Finance Ministry will host the global meeting in Delhi.",
-          "desc": "",
-          "link": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms",
-          "isNew": false
         }
       ],
-      "ts": 1798326846251,
+      "ts": 1798341861419,
       "ok": true,
       "newCount": 0
     },
@@ -165,6 +153,16 @@
       "rows": [
         {
           "sr": 1,
+          "date": "27 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Global immigration curbs in 2026: Work visas shrink, settlement gets harder",
+          "desc": "As major destinations tighten work visa eligibility, reduce temporary migration and raise the bar for permanent residency, skilled workers are reassessing where they want to build their careers",
+          "link": "https://www.business-standard.com/immigration/global-immigration-curbs-in-2026-work-visas-shrink-settlement-gets-harder-126122700010_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "26 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -174,7 +172,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "26 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -184,7 +182,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "25 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -194,7 +192,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "25 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -204,7 +202,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "25 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -214,13 +212,13 @@
           "isNew": false
         }
       ],
-      "ts": 1798326847717,
+      "ts": 1798341862675,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_4": {
       "rows": [],
-      "ts": 1798326849155,
+      "ts": 1798341863978,
       "ok": true
     },
     "NEWSLETTER_5": {
@@ -231,14 +229,13 @@
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1798326870443,
+      "ts": 1798341885016,
       "ok": true
     },
     "NEWSLETTER_7": {
       "rows": [],
-      "ts": 1798295947403,
-      "ok": false,
-      "error": "HTTP 403"
+      "ts": 1798341886264,
+      "ok": true
     },
     "NEWSLETTER_8": {
       "rows": [
@@ -254,18 +251,18 @@
         },
         {
           "sr": 2,
-          "date": "26 Dec 2026",
+          "date": "27 Dec 2026",
           "year": 2026,
           "cat": "News",
-          "title": "The wild year in the world’s hottest stock market",
-          "desc": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-          "link": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-          "isNew": false
+          "title": "Japan’s infrastructure ‘time bombs’",
+          "desc": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+          "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+          "isNew": true
         }
       ],
-      "ts": 1798326892374,
+      "ts": 1798341887878,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "SEBI_0": {
       "rows": [
@@ -3270,7 +3267,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326929098,
+      "ts": 1798341927551,
       "ok": true,
       "newCount": 0
     },
@@ -3898,7 +3895,7 @@
         },
         {
           "sr": 63,
-          "date": "04 Jul 2023",
+          "date": "03 Jul 2023",
           "year": 2023,
           "cat": "Master Circular",
           "title": "Master Circular for Credit Rating Agencies",
@@ -4118,7 +4115,7 @@
         },
         {
           "sr": 85,
-          "date": "30 Nov 2021",
+          "date": "29 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Infrastructure Investment Trusts (InvITs)",
@@ -4128,7 +4125,7 @@
         },
         {
           "sr": 86,
-          "date": "30 Nov 2021",
+          "date": "29 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Real Estate Investment Trusts (REITs)",
@@ -4617,7 +4614,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326948632,
+      "ts": 1798341948274,
       "ok": true,
       "newCount": 0
     },
@@ -4874,7 +4871,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326951188,
+      "ts": 1798341951218,
       "ok": true,
       "newCount": 0
     },
@@ -7881,7 +7878,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326986897,
+      "ts": 1798341989422,
       "ok": true,
       "newCount": 0
     },
@@ -9078,7 +9075,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326990088,
+      "ts": 1798341993015,
       "ok": true,
       "newCount": 0
     },
@@ -9105,7 +9102,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798326991778,
+      "ts": 1798341994923,
       "ok": true,
       "newCount": 0
     },
@@ -12112,7 +12109,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327044324,
+      "ts": 1798342035740,
       "ok": true,
       "newCount": 0
     },
@@ -12449,7 +12446,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327046658,
+      "ts": 1798342038125,
       "ok": true,
       "newCount": 0
     },
@@ -15456,7 +15453,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327048903,
+      "ts": 1798342040698,
       "ok": true,
       "newCount": 0
     },
@@ -15473,7 +15470,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327051761,
+      "ts": 1798342042938,
       "ok": true,
       "newCount": 0
     },
@@ -15680,7 +15677,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327053806,
+      "ts": 1798342045181,
       "ok": true,
       "newCount": 0
     },
@@ -15937,7 +15934,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327063074,
+      "ts": 1798342054304,
       "ok": true,
       "newCount": 0
     },
@@ -18944,7 +18941,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327065182,
+      "ts": 1798342056762,
       "ok": true,
       "newCount": 0
     },
@@ -19151,7 +19148,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327068247,
+      "ts": 1798342064310,
       "ok": true,
       "newCount": 0
     },
@@ -19358,7 +19355,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327071300,
+      "ts": 1798342067881,
       "ok": true,
       "newCount": 0
     },
@@ -19565,7 +19562,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327074691,
+      "ts": 1798342071186,
       "ok": true,
       "newCount": 0
     },
@@ -19622,7 +19619,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327087529,
+      "ts": 1798342083066,
       "ok": true,
       "newCount": 0
     },
@@ -19679,7 +19676,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327092366,
+      "ts": 1798342087806,
       "ok": true,
       "newCount": 0
     },
@@ -19736,7 +19733,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327097267,
+      "ts": 1798342092535,
       "ok": true,
       "newCount": 0
     },
@@ -19763,122 +19760,28 @@
           "isNew": false
         }
       ],
-      "ts": 1798327108437,
+      "ts": 1798342103538,
       "ok": true,
       "newCount": 0
     },
     "MCA_1": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "29 Sept 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#"
-        },
-        {
-          "sr": 2,
-          "date": "20 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#"
-        },
-        {
-          "sr": 3,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#"
-        },
-        {
-          "sr": 4,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#"
-        },
-        {
-          "sr": 5,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#"
-        }
-      ],
-      "ts": 1798327125799,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798342124093,
+      "ok": true
     },
     "MCA_2": {
-      "rows": [
-        {
-          "sr": 1,
-          "date": "29 Sept 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
-        },
-        {
-          "sr": 2,
-          "date": "20 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
-        },
-        {
-          "sr": 3,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
-        },
-        {
-          "sr": 4,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
-        },
-        {
-          "sr": 5,
-          "date": "17 Aug 2026",
-          "year": 2026,
-          "cat": "Orders",
-          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
-          "desc": "",
-          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders/archive.html#"
-        }
-      ],
-      "ts": 1798327143124,
-      "ok": true,
-      "newCount": 0
+      "rows": [],
+      "ts": 1798342145815,
+      "ok": true
     },
     "MCA_3": {
       "rows": [],
-      "ts": 1798327164070,
+      "ts": 1798342163386,
       "ok": true
     },
     "MCA_4": {
       "rows": [],
-      "ts": 1798327182657,
+      "ts": 1798342182511,
       "ok": true
     },
     "NFRA_0": {
@@ -19944,7 +19847,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327185437,
+      "ts": 1798342185271,
       "ok": true,
       "newCount": 0
     },
@@ -20071,7 +19974,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327186928,
+      "ts": 1798342186764,
       "ok": true,
       "newCount": 0
     },
@@ -20188,7 +20091,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327188414,
+      "ts": 1798342188245,
       "ok": true,
       "newCount": 0
     },
@@ -20315,7 +20218,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327189898,
+      "ts": 1798342189733,
       "ok": true,
       "newCount": 0
     },
@@ -20522,7 +20425,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327196436,
+      "ts": 1798342196030,
       "ok": true,
       "newCount": 0
     },
@@ -20729,7 +20632,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327201724,
+      "ts": 1798342201414,
       "ok": true,
       "newCount": 0
     },
@@ -23736,7 +23639,7 @@
           "isNew": false
         }
       ],
-      "ts": 1798327204176,
+      "ts": 1798342203776,
       "ok": true,
       "newCount": 0
     }
